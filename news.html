@@ -672,7 +672,8 @@
         };
         var pack = !isZh ? (CARD_I18N[lang] || CARD_I18N.en) : null;
         cards.forEach(function (c, idx) {
-          c.setAttribute("href", isZh ? c.getAttribute("data-zh") : c.getAttribute("data-en"));
+          var nextHref = isZh ? c.getAttribute("data-zh") : c.getAttribute("data-en");
+          if (nextHref) c.setAttribute("href", nextHref);
           var b = c.querySelector(".nr-badge");
           var t = c.querySelector(".t-title");
           var d = c.querySelector(".t-desc");

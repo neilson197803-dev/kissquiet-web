@@ -67,7 +67,7 @@
       <div class="nav-actions">
         <div class="edition-switch" aria-label="Style Comparison Switcher">
           <a href="shop.html" class="ed-pill" style="background:linear-gradient(90deg,#9333ea,#3b82f6);color:#ffffff;font-weight:700;">官方商城</a>
-          <span class="ed-pill active-cm">Cooler Master 版</span>
+          <span class="ed-pill active-cm">經典版</span>
           <a href="rog.html" class="ed-pill">電競旗艦版</a>
         </div>
         <select id="langSelect" class="lang-toggle" aria-label="Language" style="background:#141418;color:#ffffff;border:1px solid rgba(255,255,255,0.28);border-radius:999px;padding:5px 10px;font-size:0.78rem;font-weight:700;cursor:pointer;"><option value="zh">CH 中文</option><option value="en">EN English</option><option value="ja">JA 日本語</option><option value="de">DE Deutsch</option><option value="fr">FR Français</option><option value="es">ES Español</option><option value="it">IT Italiano</option></select>
@@ -293,7 +293,11 @@
             if (d[k]) el.innerHTML = d[k];
           }
         });
-        if (lang !== "zh" && AB[lang]) document.title = AB[lang].title;
+        if (lang === "zh") {
+          document.title = "關於我們 | Kiss Quiet 凱斯克";
+        } else if (AB[lang]) {
+          document.title = AB[lang].title;
+        }
       }
       document.addEventListener("DOMContentLoaded", () => {
         const initLang = localStorage.getItem("kq_lang") || "zh";
