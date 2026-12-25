@@ -3749,6 +3749,7 @@ function applyLanguage() {
   });
 
   renderCatalog();
+  if (typeof renderProductDetailPage === "function") renderProductDetailPage();
   calculatePSU();
   // Dynamic 7-language <title> localization for core pages
   (function syncDocTitle() {
