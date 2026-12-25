@@ -4723,6 +4723,24 @@ function renderProductDetailPage() {
         bannersEl.innerHTML = `<div class="kq-lux-story">${promoVideoHtml}${slidesHtml}${extraEngineering}</div>`;
         return;
       }
+      const ledSlides = (currentLang !== "zh" && window.kqGetLedStorySlides) ? window.kqGetLedStorySlides(p, locPdp, currentLang) : null;
+      if (ledSlides && ledSlides.length) {
+        bannersEl.classList.remove("raw-mode");
+        const slidesHtml = ledSlides.map((sc) => `
+            <div style="position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.12);margin-bottom:20px;background:#0a0b0e;">
+              <img src="${sc.img}" alt="${sc.title}" style="width:100%;height:auto;display:block;object-fit:cover;" loading="lazy" />
+              <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,8,12,0.92) 0%,rgba(7,8,12,0.58) 44%,rgba(7,8,12,0.04) 76%);display:flex;align-items:center;padding:clamp(20px,4.5vw,56px);">
+                <div style="max-width:460px;">
+                  <span style="display:inline-block;font-size:0.75rem;letter-spacing:0.16em;text-transform:uppercase;color:#38bdf8;font-weight:700;margin-bottom:10px;">${sc.tag}</span>
+                  <h3 style="font-size:clamp(1.35rem,2.7vw,2.2rem);line-height:1.22;color:#ffffff;font-weight:800;margin:0 0 12px;">${sc.title}</h3>
+                  <p style="font-size:clamp(0.84rem,1.15vw,0.98rem);line-height:1.72;color:#d4d4d8;margin:0;">${sc.desc}</p>
+                </div>
+              </div>
+            </div>
+        `).join("");
+        bannersEl.innerHTML = `<div class="kq-lux-story">${promoVideoHtml}${slidesHtml}</div>`;
+        return;
+      }
       bannersEl.classList.add("raw-mode");
       const fromShop = new URLSearchParams(window.location.search).get("from") === "shop";
       let filteredBanners = (currentLang !== "zh" && p.id === "led-ceiling")
