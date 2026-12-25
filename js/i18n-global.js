@@ -278,6 +278,8 @@
     "// 官方規格與架構詳情": { en: "// OFFICIAL SPECIFICATIONS & ARCHITECTURE", ja: "// 公式スペック＆設計アーキテクチャ", de: "// OFFIZIELLE SPEZIFIKATIONEN & ARCHITEKTUR", fr: "// SPÉCIFICATIONS OFFICIELLES & ARCHITECTURE", es: "// ESPECIFICACIONES OFICIALES Y ARQUITECTURA", it: "// SPECIFICHE UFFICIALI E ARCHITETTURA" },
     // ROG PSU & LED Catalog Pages (rog-psu.html & rog-led.html)
     "電源供應器全系列": { en: "Full Power Supply Lineup", ja: "PC電源ユニット全ラインナップ", de: "Komplette Netzteil-Serie", fr: "Gamme Complète d'Alimentations", es: "Gama Completa de Fuentes PSU", it: "Gamma Completa Alimentatori" },
+    "Kiss Quiet 凱斯克 電源供應器全系列": { en: "Kiss Quiet Full Power Supply Lineup", ja: "Kiss Quiet PC電源ユニット全ラインナップ", de: "Kiss Quiet Komplette Netzteil-Serie", fr: "Kiss Quiet Gamme Complète d'Alimentations", es: "Kiss Quiet Gama Completa de Fuentes PSU", it: "Kiss Quiet Gamma Completa Alimentatori" },
+    "Kiss Quiet 凱斯克 LED 節能照明全系列": { en: "Kiss Quiet Complete ECO LED Lighting Lineup", ja: "Kiss Quiet ECO LED照明 フルラインアップ", de: "Kiss Quiet Komplette ECO LED-Beleuchtung", fr: "Kiss Quiet Gamme Complète d'Éclairage LED ECO", es: "Kiss Quiet Gama Completa de Iluminación LED ECO", it: "Kiss Quiet Gamma Completa Illuminazione LED ECO" },
     "AI PSU 瓦數試算": { en: "AI PSU Wattage Calculator", ja: "AI 電源容量シミュレーター", de: "AI Netzteil-Rechner", fr: "Calculateur PSU IA", es: "Calculadora PSU IA", it: "Calcolatore PSU IA" },
     "輸出瓦數：全部": { en: "Wattage: All", ja: "出力ワット数：すべて", de: "Leistung: Alle", fr: "Puissance : Toutes", es: "Potencia: Todas", it: "Potenza: Tutte" },
     "1000W 以上旗艦": { en: "1000W+ Flagship", ja: "1000W以上 フラッグシップ", de: "1000W+ Flaggschiff", fr: "1000W+ Flagship", es: "1000W+ Flagship", it: "1000W+ Flagship" },

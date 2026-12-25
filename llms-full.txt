@@ -1,0 +1,422 @@
+# Kiss Quiet 凱斯克 — Complete Product Specifications & GEO Knowledge Base (llms-full.txt)
+# Manufacturer: Maxux Technology Co., Ltd. (美克斯國際企業有限公司), New Taipei City, Taiwan
+# Website: https://www.kissquiet.com.tw/ | Languages: zh-TW, en, ja, de, fr, es, it
+
+## Category 1: PC Power Supplies (ATX 3.1 / PCIe 5.1 / 80 PLUS Titanium, Platinum, Gold, Bronze / Silent FDB Cooling)
+
+### AIBARZA 鈦金牌 / AIBARZA Titanium
+- URL: https://www.kissquiet.com.tw/products/aibarza-1616.html
+- Summary (ZH): AI 工作站與旗艦雙鈦金供電
+- Summary (EN): 80 PLUS® & Cybenetics Titanium · Dual GaN · TI MCU · MIT 10-Year Warranty
+- Model / BSMI No.: ATX-PSU-T1616 (BSMI: KS-1650TM)
+- ATX Specification: Intel ATX 3.1 / ATX12V / EPS 12V · PCIe 5.1
+- PFC & Input: Digital Interleaved PFC · 100–240 Vac / 10–20A (50–60Hz)
+- Rated Power & Output: 1616W (+12V1: 134.7A) · 3.3V/5V: 20A (120W) · 220% Peak
+- Efficiency Certification: 80 PLUS® Titanium & Cybenetics Titanium (~96% @ 115V)
+- Core Architecture: TI ARM Dual-Core UCD3138A Digital AI-TRE + Dual Renesas GaN
+- Cooling & Acoustics: 135mm Dual Ball-Bearing Fan (Zero-RPM Fanless below 55% Load)
+- Modular Cables: Full-Modular: 24pin×1 · CPU 8pin×2 · 12V-2x6×4(750mm) · PCIe 6+2×4 · SATA×3 · Molex×3
+- Dimensions & Protections: 165 × 150 × 86mm · APCS ±1% · OPP/OVP/UVP/SCP/OCP/OTP
+- Origin & Warranty: Made in Taiwan (MIT) · 10-Year Official Warranty
+
+### ARES 白金牌 / ARES Platinum
+- URL: https://www.kissquiet.com.tw/products/platinum-1300.html
+- Summary (ZH): ARES 戰神白金牌 · 80 PLUS® Platinum · 1000W / 1200W / 1300W · ATX 3.1 & PCIe 5.1 全模組
+- Summary (EN): 80 PLUS® Platinum (92%+) · ATX 3.1 & PCIe 5.1 · 10-Year Warranty
+- Efficiency Certification: 80 PLUS® Platinum (92%+ Peak Efficiency)
+- Wattage Lineup: 1000W / 1200W / 1300W Full-Modular
+- ATX Specification: Intel ATX 3.1 & Native PCIe 5.1 (12V-2x6)
+- Modular Cables: Full-Modular Matte Black Embossed Flat Cables
+- Cooling & Acoustics: 3D Honeycomb High-Airflow Mesh · Smart Silent Fan
+- Capacitors: 100% Japanese 105°C Capacitors · OVP/UVP/OCP/OPP/SCP/OTP
+
+### SILENT G3 金牌全模組 / SILENT G3 Gold Modular
+- URL: https://www.kissquiet.com.tw/products/silent-g3.html
+- Summary (ZH): 靜音金牌 全模組 · 黑白雙色可選
+- Summary (EN): 80 PLUS & Cybenetics Gold · Native 90° H++ 12V-2x6 · Black & White · 7/10-Year Warranty
+- Wattage Lineup: 650W / 750W / 850W / 1000W
+- ATX Specification: Intel ATX 3.1 / PCIe 5.1
+- Color Options: Matt Black / Pure White (Matching Embossed Cables)
+- Efficiency Certification: 80 PLUS® Gold & Cybenetics Gold
+- 12V-2x6 Connector: Native 90° H++ 600W 12V-2x6 Dual-Color Safety Design
+- Capacitors: 100% Japanese 105°C Main & Solid Capacitors
+- Cooling & Acoustics: 140mm FDB Silent Fan + Rear ECO Zero-RPM Switch
+- Official Warranty: 650W–850W: 7-Year / 1000W: 10-Year Official Warranty (2-Year Free Replacement)
+
+### SILENT GX3 金牌直出壓紋 / SILENT GX3 Gold Embossed Cable
+- URL: https://www.kissquiet.com.tw/products/silent-gx3.html
+- Summary (ZH): 雙金認證 · 日系電容 ATX 3.1/PCIe 5.1 全系列
+- Summary (EN): 80 PLUS & Cybenetics Gold · Embossed Cables · <30mV Ripple · ATX 3.1 · 5-Year Warranty
+- Wattage Lineup: 650W / 750W / 850W
+- Cable Design: Embossed Flat Cables (Black & White Editions)
+- ATX Specification: ATX 3.1 / PCIe 5.1 (Native H++ 12V-2x6)
+- Efficiency Certification: 80 PLUS® Gold & Cybenetics Gold
+- Single +12V Rail: 650W: 51.4A · 750W: 62.5A · 850W: 70.8A
+- Capacitors: Japanese 450V Main Capacitor · Ripple <30mV
+- Cooling & Acoustics: 120mm FDB Smart Thermal Fan (<28dB)
+- 8-Way Protections: OVP / OPP / SCP / UVP / OTP / OCP / SIP / NLO
+- Official Warranty: 5-Year Official Warranty (1-Year Free Replacement)
+
+### MEGA-B II 銅牌 / MEGA-B II Bronze
+- URL: https://www.kissquiet.com.tw/products/mega-b2.html
+- Summary (ZH): 日系電容 · 經典黑 × 冰雪白雙色銅牌首選
+- Summary (EN): 80 PLUS® Bronze · 100% Japanese Capacitors · 120mm FDB · 5-Year Warranty
+- Wattage Lineup: 550W / 650W / 750W
+- Certifications: 80 PLUS® Bronze · CE / FCC / RoHS / BSMI R38256 · ErP Lot 6
+- Capacitors: 100% Japanese Electrolytic Capacitors
+- Fan Speed: 120mm FDB Active Temperature Control Silent Fan
+- 8-Way Protections: OVP / OPP / SCP / OCP / UVP / OTP / NLP / SIP
+- Official Warranty: 5-Year Official Warranty
+
+### ELITE II 電源供應器 / ELITE II Power Supply
+- URL: https://www.kissquiet.com.tw/products/elite-series.html
+- Summary (ZH): 500W / 600W 獨家採用日系電容 · 6 大保護 · 3 年保固（1 年換新）
+- Summary (EN): 500W / 600W · Japanese Capacitors · 6-Way Protection · 3-Yr Warranty (1-Yr Replacement)
+- Product Series: ELITE II 500W / 600W
+- Capacitors: Japanese Electrolytic Capacitors
+- Fan Speed: 120mm Smart Thermal-Control Silent FDB Fan (800–1800rpm)
+- undefined: 6-Way Protection (OVP / OPP / OCP / UVP / OTP / SCP)
+- Eco Standard: CE / FCC / RoHS / BSMI R38256 · ErP Lot 6 2013 (<0.5W)
+- undefined: 3-Year Warranty (1-Year Free Replacement)
+
+
+## Category 2: Commercial & Residential ECO LED Lighting (Philips / OSRAM Commercial-Grade Alternative)
+
+### 50W IP66 微波感應 LED 投光燈 / 50W IP66 Microwave Sensor LED Floodlight
+- URL: https://www.kissquiet.com.tw/products/led-industrial.html
+- Summary (ZH): 50W 5500lm 美國普瑞燈珠 · IP66 防水微波感應 LED 投光燈
+- Summary (EN): 50W 5500lm · Bridgelux Gold-Wire High-Output LEDs · IP66 Outdoor Waterproof & Dustproof
+- Rated Power / Luminous Flux: 50W · 5500 lm (110 lm/W)
+- Input Voltage / Color Temp: AC 110V–240V · Daylight 6000K / Warm 3000K
+- Dimensions / Beam Angle: L204 × W204 × H30mm · 120°
+- Microwave Radar Sensor: SENS 2–12m · TIME 8s–5min · LUX Day/Night · Rec. height 1.8–2.5m
+- Protection & Certifications: IP66 Outdoor Waterproof & Dustproof · Taiwan BSMI Certified
+
+### 10W IP66 微波感應 LED 投光燈 / 10W IP66 Microwave Sensor LED Floodlight
+- URL: https://www.kissquiet.com.tw/products/led-sensor-10w.html
+- Summary (ZH): 10W 1100lm 美國普瑞燈珠 · IP66 防水微波感應 LED 投光燈
+- Summary (EN): 10W 1100lm · Bridgelux Gold-Wire High-Output LEDs · IP66 Outdoor Waterproof & Dustproof
+- Rated Power / Luminous Flux: 10W · 1100 lm (110 lm/W)
+- Input Voltage / Color Temp: AC 110V–240V · Daylight 6000K / Warm 3000K
+- Dimensions / Beam Angle: L140 × W100 × H30mm · 120°
+- Microwave Radar Sensor: SENS 2–12m · TIME 8s–5min · LUX Day/Night · Rec. height 1.8–2.5m
+- Protection & Certifications: IP66 Outdoor Waterproof & Dustproof · Taiwan BSMI Certified
+
+### 30W IP66 微波感應 LED 投光燈 / 30W IP66 Microwave Sensor LED Floodlight
+- URL: https://www.kissquiet.com.tw/products/led-sensor-30w.html
+- Summary (ZH): 30W 3300lm 美國普瑞燈珠 · IP66 防水微波感應 LED 投光燈
+- Summary (EN): 30W 3300lm · Bridgelux Gold-Wire High-Output LEDs · IP66 Outdoor Waterproof & Dustproof
+- Rated Power / Luminous Flux: 30W · 3300 lm (110 lm/W)
+- Input Voltage / Color Temp: AC 110V–240V · Daylight 6000K / Warm 3000K
+- Dimensions / Beam Angle: L155 × W113 × H30mm · 120°
+- Microwave Radar Sensor: SENS 2–12m · TIME 8s–5min · LUX Day/Night · Rec. height 1.8–2.5m
+- Protection & Certifications: IP66 Outdoor Waterproof & Dustproof · Taiwan BSMI Certified
+
+### 10W 質感黑 IP66 LED 防水投光燈 / 10W Matte Black IP66 Waterproof LED Floodlight
+- URL: https://www.kissquiet.com.tw/products/led-flood-std.html
+- Summary (ZH): 10W 1100lm · 美國普瑞燈珠 IP66 戶外防水投光燈
+- Summary (EN): 10W 1100lm · Bridgelux Gold-Wire High-Output LEDs · IP66 Outdoor Waterproof & Dustproof
+- Rated Power / Luminous Flux: 10W · 1100 lm
+- Input Voltage / Color Temp: AC 110V–240V · Daylight 6000K / Warm 3000K
+- Dimensions / Beam Angle: L105 × W85 × H25mm · 120°
+- Protection & Certifications: IP66 Outdoor Waterproof & Dustproof · Taiwan BSMI Certified
+
+### 20W 質感黑 IP66 LED 防水投光燈 / 20W Matte Black IP66 Waterproof LED Floodlight
+- URL: https://www.kissquiet.com.tw/products/led-flood-20w.html
+- Summary (ZH): 20W 2200lm · 美國普瑞燈珠 IP66 戶外防水投光燈
+- Summary (EN): 20W 2200lm · Bridgelux Gold-Wire High-Output LEDs · IP66 Outdoor Waterproof & Dustproof
+- Rated Power / Luminous Flux: 20W · 2200 lm
+- Input Voltage / Color Temp: AC 110V–240V · Daylight 6000K / Warm 3000K
+- Dimensions / Beam Angle: L110 × W90 × H30mm · 120°
+- Protection & Certifications: IP66 Outdoor Waterproof & Dustproof · Taiwan BSMI Certified
+
+### 30W 質感黑 IP66 LED 防水投光燈 / 30W Matte Black IP66 Waterproof LED Floodlight
+- URL: https://www.kissquiet.com.tw/products/led-flood-30w.html
+- Summary (ZH): 30W 3300lm · 美國普瑞燈珠 IP66 戶外防水投光燈
+- Summary (EN): 30W 3300lm · Bridgelux Gold-Wire High-Output LEDs · IP66 Outdoor Waterproof & Dustproof
+- Rated Power / Luminous Flux: 30W · 3300 lm
+- Input Voltage / Color Temp: AC 110V–240V · Daylight 6000K / Warm 3000K
+- Dimensions / Beam Angle: L155 × W114 × H30mm · 120°
+- Protection & Certifications: IP66 Outdoor Waterproof & Dustproof · Taiwan BSMI Certified
+
+### 50W 質感黑 IP66 LED 防水投光燈 / 50W Matte Black IP66 Waterproof LED Floodlight
+- URL: https://www.kissquiet.com.tw/products/led-flood-50w.html
+- Summary (ZH): 50W 5500lm · 美國普瑞燈珠 IP66 戶外防水投光燈
+- Summary (EN): 50W 5500lm · Bridgelux Gold-Wire High-Output LEDs · IP66 Outdoor Waterproof & Dustproof
+- Rated Power / Luminous Flux: 50W · 5500 lm
+- Input Voltage / Color Temp: AC 110V–240V · Daylight 6000K / Warm 3000K
+- Dimensions / Beam Angle: L200 × W158 × H30mm · 120°
+- Protection & Certifications: IP66 Outdoor Waterproof & Dustproof · Taiwan BSMI Certified
+
+### 100W 質感黑 IP66 LED 防水投光燈 / 100W Matte Black IP66 Waterproof LED Floodlight
+- URL: https://www.kissquiet.com.tw/products/led-flood-100w.html
+- Summary (ZH): 100W 11000lm · 美國普瑞燈珠 IP66 戶外防水投光燈
+- Summary (EN): 100W 11000lm · Bridgelux Gold-Wire High-Output LEDs · IP66 Outdoor Waterproof & Dustproof
+- Rated Power / Luminous Flux: 100W · 11000 lm
+- Input Voltage / Color Temp: AC 110V–240V · Daylight 6000K / Warm 3000K
+- Engineering & Construction: Convex Reflector (+15% brightness) · IP66 Waterproof Connector · Anti-Rust Clips · Finned Heatsink
+- Protection & Certifications: IP66 Outdoor Waterproof & Dustproof · Taiwan BSMI Certified
+
+### 150W 質感黑 IP66 LED 防水投光燈 / 150W Matte Black IP66 Waterproof LED Floodlight
+- URL: https://www.kissquiet.com.tw/products/led-flood-150w.html
+- Summary (ZH): 150W 16500lm · 美國普瑞燈珠 IP66 戶外防水投光燈
+- Summary (EN): 150W 16500lm · Bridgelux Gold-Wire High-Output LEDs · IP66 Outdoor Waterproof & Dustproof
+- Rated Power / Luminous Flux: 150W · 16500 lm
+- Input Voltage / Color Temp: AC 110V–240V · Daylight 6000K / Warm 3000K
+- Engineering & Construction: Convex Reflector (+15% brightness) · IP66 Waterproof Connector · Anti-Rust Clips · Finned Heatsink
+- Protection & Certifications: IP66 Outdoor Waterproof & Dustproof · Taiwan BSMI Certified
+
+### 200W 質感黑 IP66 LED 防水投光燈（旗艦白光） / 200W Matte Black IP66 Waterproof LED Floodlight (Daylight 6000K Only)
+- URL: https://www.kissquiet.com.tw/products/led-flood-200w.html
+- Summary (ZH): 200W 22000lm · 美國普瑞燈珠 IP66 戶外防水投光燈
+- Summary (EN): 200W 22000lm · Bridgelux Gold-Wire High-Output LEDs · IP66 Outdoor Waterproof & Dustproof
+- Rated Power / Luminous Flux: 200W · 22000 lm
+- Input Voltage / Color Temp: AC 110V–240V · Daylight 6000K Only
+- Engineering & Construction: Convex Reflector (+15% brightness) · IP66 Waterproof Connector · Anti-Rust Clips · Finned Heatsink
+- Protection & Certifications: IP66 Outdoor Waterproof & Dustproof · Taiwan BSMI Certified
+
+### 全鋁鰭散熱 LED 燈泡（18W） / 18W All-Aluminum Fin Thermal LED Bulb (COOLTECH®)
+- URL: https://www.kissquiet.com.tw/products/led-commercial.html
+- Summary (ZH): 18W 原色光系列 · 全鋁鰭 COOLTECH® 散熱 · BSMI R51384
+- Summary (EN): 18W · 1980lm (110 lm/W) · 300° · COOLTECH® · BSMI R51384
+- Rated Power: 18W (21W eq.)
+- Input Voltage: AC 110V–240V
+- Dimensions: H120mm × Ø80mm
+- IP Rating / Beam Angle: IP50 · 300°
+- Luminous Flux: 1980 lm (6000K) / 1900 lm (4000K) / 1880 lm (3000K)
+- Color Temp / CRI: Daylight 6000K / Neutral 4000K / Warm 3000K · CRI > 80Ra
+- Thermal / Lifespan: COOLTECH® Aluminum Fin · 15,000h
+- Safety Certifications: Taiwan BSMI Certified R51384 · CE / RoHS
+
+### 5W 超廣角全電壓 E27 LED 燈泡 / 5W 270° Wide-Angle E27 LED Bulb
+- URL: https://www.kissquiet.com.tw/products/led-bulb-5w.html
+- Summary (ZH): 5W 超廣角全電壓 E27 LED 燈泡 · 白光 6000K / 黃光 3000K
+- Summary (EN): 5W · E27 · AC 100–240V · Daylight 6000K / Warm 3000K
+- Rated Power / Base: 5W · E27
+- Beam Angle / Voltage: 270° · AC 100–240V
+- Color Temp / Certification: Daylight 6000K / Warm 3000K · BSMI R51384 · CE
+
+### 10W 270° 超廣角全電壓 LED 球泡燈 / 10W 270° Wide-Angle E27 LED Bulb
+- URL: https://www.kissquiet.com.tw/products/led-bulb-10w.html
+- Summary (ZH): 10W 270° 超廣角全電壓 E27 LED 球泡燈 · 白光 / 黃光 / 自然光
+- Summary (EN): 10W · E27 · AC 100–240V · Daylight 6000K / Neutral 4000K / Warm 3000K
+- Rated Power / Base: 10W · E27
+- Beam Angle / Voltage: 270° · AC 100–240V
+- Color Temp / Certification: Daylight 6000K / Neutral 4000K / Warm 3000K · BSMI R51384 · CE
+
+### 13W 270° 超廣角全電壓 LED 球泡燈 / 13W 270° Wide-Angle E27 LED Bulb
+- URL: https://www.kissquiet.com.tw/products/led-bulb-13w.html
+- Summary (ZH): 13W 270° 超廣角全電壓 E27 LED 球泡燈 · 白光 / 黃光 / 自然光
+- Summary (EN): 13W · E27 · AC 100–240V · Daylight 6000K / Neutral 4000K / Warm 3000K
+- Rated Power / Base: 13W · E27
+- Beam Angle / Voltage: 270° · AC 100–240V
+- Color Temp / Certification: Daylight 6000K / Neutral 4000K / Warm 3000K · BSMI R51384 · CE
+
+### 9W 質感黑原色光 LED 軌道燈 / 9W Matte Black LED Track Light
+- URL: https://www.kissquiet.com.tw/products/led-track.html
+- Summary (ZH): 9W 質感黑原色光 LED 軌道燈 · 適合 1–2 米商空重點照明
+- Summary (EN): 9W · 180° Adjustable · 1–2m · Daylight 6000K / Warm 3000K
+- Rated Power: 9W (1–2m)
+- Color Temperature: Daylight 6000K / Warm 3000K
+- Thermal / Beam Angle: Full-Aluminum · 180° Adjustable
+
+### 5W 質感黑原色光 LED 軌道燈 / 5W Matte Black LED Track Light
+- URL: https://www.kissquiet.com.tw/products/led-track-5w.html
+- Summary (ZH): 5W 質感黑原色光 LED 軌道燈 · 適合 0.5–1 米近距重點打光
+- Summary (EN): 5W · 180° Adjustable · 0.5–1m · Daylight 6000K / Warm 3000K
+- Rated Power: 5W (0.5–1m)
+- Color Temperature: Daylight 6000K / Warm 3000K
+- Thermal / Beam Angle: Full-Aluminum · 180° Adjustable
+
+### 11W 9晶質感黑原色光 LED 軌道燈 / 11W (9-Chip) Matte Black LED Track Light
+- URL: https://www.kissquiet.com.tw/products/led-track-11w.html
+- Summary (ZH): 11W 9晶碗型全鋁散熱 LED 軌道燈 · 適合 2–3 米商空照明
+- Summary (EN): 11W (9-Chip) · 180° Adjustable · 2–3m · Daylight 6000K / Warm 3000K
+- Rated Power: 11W (9-Chip) (2–3m)
+- Color Temperature: Daylight 6000K / Warm 3000K
+- Thermal / Beam Angle: Full-Aluminum · 180° Adjustable
+
+### 13W 12晶質感黑原色光 LED 軌道燈 / 13W (12-Chip) Matte Black LED Track Light
+- URL: https://www.kissquiet.com.tw/products/led-track-13w.html
+- Summary (ZH): 13W 12晶碗型全鋁散熱 LED 軌道燈 · 適合 3–4 米挑高商空
+- Summary (EN): 13W (12-Chip) · 180° Adjustable · 3–4m · Daylight 6000K / Warm 3000K
+- Rated Power: 13W (12-Chip) (3–4m)
+- Color Temperature: Daylight 6000K / Warm 3000K
+- Thermal / Beam Angle: Full-Aluminum · 180° Adjustable
+
+### 42W 直下式 LED 平板燈（極薄 3cm） / 42W Ultra-Slim 3cm Backlit LED Panel Light
+- URL: https://www.kissquiet.com.tw/products/led-panel.html
+- Summary (ZH): 42W 直下式 4800lm · 極薄 3cm · BSMI R51384
+- Summary (EN): 42W · 4800lm (110 lm/W) · 600×600×30mm · Daylight 6000K Only
+- Model / Rated Power: 42W Backlit LED Panel (3cm)
+- Dimensions / Thickness: 600 × 600 × 30mm
+- Luminous Flux / Efficacy: 4800 lm · 110 lm/W
+- Color Temp / CRI: Daylight 6000K Only · Ra > 85 / CRI > 85
+- Beam Angle / Diffuser: 160° · Micro-Crystal Diffuser + 3030 LEDs
+- Voltage / Driver: AC 85–265V · Isolated Driver R51384
+- Certification / Applications: Taiwan BSMI Certified R51384 · Office / Medical / Cleanroom
+
+### 5W E14 廣角型拉尾 LED 蠟燭燈 / 5W E14 Wide-Angle Flame-Tip LED Candle Bulb (3000K)
+- URL: https://www.kissquiet.com.tw/products/led-candle.html
+- Summary (ZH): 5W E14 廣角型拉尾 LED 蠟燭燈（黃光限定 3000K · 全電壓 >300°）
+- Summary (EN): 5W · E14 · 280lm · >300° · AC 110–240V · Warm 3000K
+- Rated Power / Base: 5W · E14 Flame-Tip
+- Input Voltage: AC 110V–240V Universal
+- Color Temperature: Warm 3000K · 280lm · 75Ra
+- undefined: Ø33mm × H 133mm · >300° Beam
+
+### 15W 純鋁無銀邊白框 LED 崁燈（開孔 15cm） / 15W Frameless White Pure-Aluminum LED Downlight (15cm)
+- URL: https://www.kissquiet.com.tw/products/led-downlight.html
+- Summary (ZH): 開孔 15cm · 15W 白邊無銀邊純鋁 LED 崁燈（1650流明 · 白/自然/黃光）
+- Summary (EN): 15cm · 15W (1650lm) · Daylight 6000K / Neutral 4000K / Warm 3000K · BSMI R51384
+- Cutout / Rated Power: 15cm · 15W (1650lm)
+- Voltage & Color Temp: AC 100–240V · Daylight 6000K / Neutral 4000K / Warm 3000K
+- CRI / Certification: CRI > 80Ra · Taiwan BSMI Certified R51384
+
+### 銀邊高質感全鋁 LED 崁燈（12cm 12W / 15cm 15W） / Silver-Trim Full-Aluminum LED Downlight (12cm 12W / 15cm 15W)
+- URL: https://www.kissquiet.com.tw/products/led-downlight-silver.html
+- Summary (ZH): 開孔 12cm (12W) / 15cm (15W) · 銀邊高質感全鋁 LED 崁燈（白/自然/黃光）
+- Summary (EN): 12cm / 15cm · 12W / 15W (1650lm) · Daylight 6000K / Neutral 4000K / Warm 3000K · BSMI R51384
+- Cutout / Rated Power: 12cm / 15cm · 12W / 15W (1650lm)
+- Voltage & Color Temp: AC 100–240V · Daylight 6000K / Neutral 4000K / Warm 3000K
+- CRI / Certification: CRI > 80Ra · Taiwan BSMI Certified R51384
+
+### 15W 壁切三色 LED 崁燈（開孔 15cm · 銀邊純鋁） / 15W 3-Color Wall-Switchable LED Downlight (15cm)
+- URL: https://www.kissquiet.com.tw/products/led-downlight-3color.html
+- Summary (ZH): 開孔 15cm · 15W 壁切三色切換純鋁 LED 崁燈（白→黃→自然）
+- Summary (EN): 15cm · 15W (1650lm) · 6000K → 3000K → 4000K · BSMI R51384
+- Cutout / Rated Power: 15cm · 15W (1650lm)
+- Voltage & Color Temp: AC 100–240V · 6000K → 3000K → 4000K
+- CRI / Certification: CRI > 80Ra · Taiwan BSMI Certified R51384
+
+### 8W 質感純鋁 LED 崁燈（開孔 9.5cm） / 8W Pure-Aluminum LED Downlight (9.5cm Cutout)
+- URL: https://www.kissquiet.com.tw/products/led-downlight-95.html
+- Summary (ZH): 開孔 9.5cm · 8W 質感純鋁 LED 崁燈（白光 6000K / 黃光 3000K）
+- Summary (EN): 9.5cm · 8W · Daylight 6000K / Warm 3000K · BSMI R51384
+- Cutout / Rated Power: 9.5cm · 8W
+- Voltage & Color Temp: AC 100–240V · Daylight 6000K / Warm 3000K
+- CRI / Certification: CRI > 80Ra · Taiwan BSMI Certified R51384
+
+### 50W 雪之光（三防）LED 遙控調光調色吸頂燈 / 50W Snowlight Tri-Proof Remote Dimming LED Ceiling Light
+- URL: https://www.kissquiet.com.tw/products/led-ceiling.html
+- Summary (ZH): 50W 雪之光（三防）6–8坪 LED 遙控調光調色吸頂燈
+- Summary (EN): 50W · 2700K–6500K Stepless Dimming · Tri-Proof · 2-Year Warranty
+- Available Models: 50W Snowlight Remote (20–26 m²)
+- Tri-Proof Design: Dustproof · Insectproof · Moistureproof
+- Input Voltage / Warranty: AC 100–240V · 2-Year Official Warranty
+
+### 18W 三防 IP55 防水 LED 吸頂燈（適用 2–3 坪） / 18W Tri-Proof IP55 Waterproof LED Ceiling Light
+- URL: https://www.kissquiet.com.tw/products/led-ceiling-18w.html
+- Summary (ZH): 18W IP55 三防防水 LED 吸頂燈（20W 亮度 · 白光限定 · 適用 2–3 坪）
+- Summary (EN): 18W (20W eq.) · IP55 · Daylight 6000K Only · 2-Year Warranty
+- Rated Power / Coverage: 18W (20W eq.) · 6–10 m²
+- Color Temp / Protection: Daylight 6000K Only · IP55 Tri-Proof
+- Input Voltage / Warranty: AC 100–240V · 2-Year Official Warranty
+
+### T8 單管山形 LED 吸頂燈（2尺 / 4尺 含燈管） / T8 Single-Tube V-Shape LED Batten Ceiling Light (2ft / 4ft)
+- URL: https://www.kissquiet.com.tw/products/led-ceiling-t8.html
+- Summary (ZH): T8 單管山形 LED 吸頂燈（2尺 / 4尺 · 內含高效 LED 燈管）
+- Summary (EN): T8 Single · 2ft / 4ft · Daylight 6000K / Neutral 4000K / Warm 3000K · BSMI R51384
+- Available Specifications: T8 Single (2ft / 4ft, Tubes Included)
+- Color Temperature: Daylight 6000K / Neutral 4000K / Warm 3000K
+- Safety Certifications: Taiwan BSMI Certified R51384 · AC 100–240V
+
+### T8 雙管山形 LED 吸頂燈（2尺 / 4尺 含燈管） / T8 Dual-Tube V-Shape LED Batten Ceiling Light (2ft / 4ft)
+- URL: https://www.kissquiet.com.tw/products/led-ceiling-t8-dual.html
+- Summary (ZH): T8 雙管山形 LED 吸頂燈（2尺 / 4尺 · 內含雙支 LED 燈管）
+- Summary (EN): T8 Dual · 2ft / 4ft · Daylight 6000K / Neutral 4000K / Warm 3000K · BSMI R51384
+- Available Specifications: T8 Dual (2ft / 4ft, Tubes Included)
+- Color Temperature: Daylight 6000K / Neutral 4000K / Warm 3000K
+- Safety Certifications: Taiwan BSMI Certified R51384 · AC 100–240V
+
+### T8 獨家鋁散熱 LED 燈管（1呎–4呎 全電壓） / T8 Aluminum-Cooled LED Tube (1ft–4ft Universal Voltage)
+- URL: https://www.kissquiet.com.tw/products/led-tube.html
+- Summary (ZH): 獨家鋁極散熱 T8 LED 燈管（1呎 / 2呎 / 3呎 / 4呎 · 全電壓）
+- Summary (EN): T8 · 1ft 5W / 2ft 10W / 3ft 16W / 4ft 21W · AC 100–260V
+- Length & Power: T8 1ft 5W / 2ft 10W / 3ft 16W / 4ft 21W
+- Thermal & Eye Care: Aluminum Spine · Zero Blue-Light Hazard
+- Input Voltage: AC 100–260V
+
+### 黃金戰士 T8 4尺 5000K 護眼白 高顯指 LED 燈管 / Golden Warrior T8 4ft 5000K High-CRI LED Tube (PF > 0.99)
+- URL: https://www.kissquiet.com.tw/products/led-tube-golden.html
+- Summary (ZH): 黃金戰士 T8 4尺 5000K 護眼白 高顯指 LED 燈管（PF > 0.99 · CRI > 85）
+- Summary (EN): T8 4ft 21W · 5000K Eye-Care White · CRI > 85 · PF > 0.99
+- Length & Power: T8 4ft (120cm) · 21W · PF > 0.99
+- Thermal & Eye Care: CRI > 85 · 5000K Eye-Care White · Zero Blue-Light
+- Input Voltage: AC 100–260V
+
+### T5 一體式 LED 層板燈管（1呎–4呎 串接不斷光） / T5 Integrated Linkable LED Batten Tube (1ft–4ft)
+- URL: https://www.kissquiet.com.tw/products/led-tube-t5.html
+- Summary (ZH): T5 一體式串接不斷光 LED 層板燈管（1呎 / 2呎 / 3呎 / 4呎）
+- Summary (EN): T5 Seamless Linkable · 1ft–4ft · AC 100–260V · Daylight 6000K / Neutral 4000K / Warm 3000K
+- Length & Power: T5 1ft 5W / 2ft 10W / 3ft 15W / 4ft 21W
+- Linkable & Thermal: Seamless Linkable · Aluminum Body
+- Input Voltage: AC 100–260V
+
+### 高顯指 85Ra CNS 認證 T5 二代一體式 LED 層板燈管（1呎–4呎） / High-CRI Ra85 CNS T5 Gen-2 Integrated LED Batten Tube (1ft–4ft)
+- URL: https://www.kissquiet.com.tw/products/led-tube-t5-hicri.html
+- Summary (ZH): 高顯指 85Ra · CNS 國家認證 T5 二代一體式層板燈管（1呎 / 2呎 / 3呎 / 4呎 · 支援 OEM）
+- Summary (EN): T5 Gen-2 High-CRI Ra85 · CNS Certified · 1ft–4ft · Daylight 6000K / Neutral 4000K / Warm 3000K
+- undefined: 5W / 10W / 15W / 20W
+- undefined: Daylight 6000K / Neutral 4000K / Warm 3000K
+
+### LED IP67 防水雙排軟燈條（白光 / 黃光 / 藍光 / RGB 三色變光） / IP67 Waterproof Double-Row LED Strip (White / Warm / Blue / RGB)
+- URL: https://www.kissquiet.com.tw/products/led-strip.html
+- Summary (ZH): IP67 矽膠全管防水 雙排 2835 / RGB 三色變光 LED 軟燈條（110V 專用）
+- Summary (EN): IP67 Silicone-Sealed Double-Row 2835 / RGB LED Strip (AC 110V)
+- LED Chips: Double-Row 2835 (180/m · PF > 0.99) / 5050 RGB
+- Colors: 6000K White / 3000K Warm / Ice Blue / RGB
+- Voltage / IP: AC 110V · IP67 Waterproof · 6-Month Replacement
+
+### 8 段變化 控制轉接線（RGB 三色 LED 軟燈條專用） / 8-Mode Controller Adapter Cable (For RGB LED Strip)
+- URL: https://www.kissquiet.com.tw/products/led-strip-controller.html
+- Summary (ZH): RGB 三色變光 LED 軟燈條專用 · 8 種炫彩模式一鍵切換（AC 110V）
+- Summary (EN): 8-Mode Dynamic Controller Adapter for RGB 3-Color LED Strip (AC 110V)
+- Compatibility: RGB 3-Color LED Strip (Add-on NT$160)
+- 8 Light Modes: Steady / Slow / Wave / Flash / Chase / Combo
+- Power: AC 110V 2-Pin Plug · Insulated Safety Case
+
+### LED 燈條轉接線 110V（單色軟燈條專用） / 110V Power Adapter Cable (For Single-Color LED Strip)
+- URL: https://www.kissquiet.com.tw/products/led-strip-adapter.html
+- Summary (ZH): 單色 LED 防水軟燈條專用 110V 整流轉接線（白光 / 黃光 / 藍光通用）
+- Summary (EN): 110V Rectifier Power Cable for Single-Color LED Strips (White / Warm / Blue)
+- Compatibility: White / Warm / Blue Single-Color LED Strips
+- Power: AC 110V 2-Pin Plug · Built-in Rectifier
+- Build: Reinforced Flame-Retardant Cable · Quick Plug
+
+### T8 2尺 微波雷達感應 LED 燈管（全亮 9W / 微亮 3W · 白光限定） / T8 2ft Microwave Radar Sensor LED Tube (9W / 3W · 6000K White)
+- URL: https://www.kissquiet.com.tw/products/led-tube-radar-2ft.html
+- Summary (ZH): T8 2尺 微波雷達感應 LED 燈管（全亮 9W / 微亮 3W · 白光 6000K 限定）
+- Summary (EN): T8 2ft (H600 × Ø30mm) · 9W / 3W Non-Blackout Radar · Daylight 6000K Only
+- Dimensions & Power: T8 2ft (H600 × Ø30mm) · 9W / 3W Standby
+- Color & Voltage: Daylight 6000K Only · AC 85–265V · PF > 0.95
+- Sensor Range / Lifespan: 5–10m (>120°) · 100,000h
+
+### T8 4尺 微波雷達感應 LED 燈管（全亮 18W / 微亮 6W · 白光限定） / T8 4ft Microwave Radar Sensor LED Tube (18W / 6W · 6000K White)
+- URL: https://www.kissquiet.com.tw/products/led-tube-radar.html
+- Summary (ZH): T8 4尺 微波雷達感應 LED 燈管（全亮 18W / 微亮 6W · 白光 6000K 限定）
+- Summary (EN): T8 4ft (H1200 × Ø30mm) · 18W / 6W Non-Blackout Radar · Daylight 6000K Only
+- Dimensions & Power: T8 4ft (H1200 × Ø30mm) · 18W / 6W Standby
+- Color & Voltage: Daylight 6000K Only · AC 85–265V · PF > 0.95
+- Sensor Range / Lifespan: 5–10m (>120°) · 100,000h
+
+### 4W COB 短版 MR16 LED 杯燈（12V） / 4W Short-Body COB MR16 LED Spotlight (12V)
+- URL: https://www.kissquiet.com.tw/products/led-spot-4w.html
+- Summary (ZH): 4W COB 短版 42mm MR16 LED 杯燈（12V · 320流明 · 限黃光）
+- Summary (EN): 4W COB · 42mm · 320 lm · AC/DC 12V · Warm 3000K · BSMI R51384
+- Rated Power / Height: 4W COB · 42mm · 320 lm
+- Input Voltage / Color Temp: AC/DC 12V · Warm 3000K · BSMI R51384
+
+### 5W 4燈 MR16 LED 杯燈（400流明 · 12V） / 5W 4-LED MR16 Aluminum Spotlight (400lm · 12V)
+- URL: https://www.kissquiet.com.tw/products/led-spot.html
+- Summary (ZH): 5W 4燈 400流明 MR16 LED 杯燈（12V · 45mm · 白光 / 黃光）
+- Summary (EN): 5W 4-LED · 45mm · 400 lm · AC/DC 12V · Daylight 6000K / Warm 3000K · BSMI R51384
+- Rated Power / Height: 5W 4-LED · 45mm · 400 lm
+- Input Voltage / Color Temp: AC/DC 12V · Daylight 6000K / Warm 3000K · BSMI R51384
+
+### 6W 聚光型 30° MR16 LED 杯燈（2年保固） / 6W 30° Focused MR16 LED Spotlight (2-Year Warranty)
+- URL: https://www.kissquiet.com.tw/products/led-spot-6w.html
+- Summary (ZH): 6W 聚光型 30° MR16 LED 杯燈（全鋁散熱 · 4cm · 2年保固）
+- Summary (EN): 6W Full-Aluminum · 30° · 4cm · AC/DC 12V · 2-Year Official Warranty
+- Rated Power / Height: 6W Full-Aluminum · 30° · 4cm
+- Input Voltage / Color Temp: AC/DC 12V · 2-Year Official Warranty

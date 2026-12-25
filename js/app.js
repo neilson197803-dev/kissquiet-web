@@ -5171,72 +5171,214 @@ document.addEventListener("DOMContentLoaded", () => {
       document.head.appendChild(st);
     }
 
+    const MEGA_I18N = {
+      zh: {
+        tabPsu: "電源供應器 PSU 全系列", tabLed: "LED 節能照明全系列",
+        viewPsu: "瀏覽全部電源供應器 →", viewLed: "瀏覽全部 LED 照明 →",
+        cardsPsu: [
+          ["FLAGSHIP TITANIUM", "AIBARZA 鈦金牌 1616W", "MIT 台灣製造雙鈦金 · 全數位 AI 工作站旗艦"],
+          ["ATX 3.1 GOLD", "SILENT G3 金牌全模組", "650W–1000W 黑白雙色 · 原生 90° H++ · 7 年 / 10 年保固"],
+          ["80 PLUS GOLD", "SILENT GX3 金牌直出壓紋線", "650W–850W 雙金認證 · 黑白雙色直出壓紋線 · 5 年保固"],
+          ["80 PLUS BRONZE", "MEGA-B II 銅牌電源", "全日系電解電容主流電競首選 · 5 年原廠保固"],
+          ["JAPANESE CAPS", "ELITE II 500W / 600W", "日本電容高穩定裝機電源 · 全電壓靜音溫控"],
+          ["ALL POWER SUPPLIES", "檢視全部電源與瓦數試算", "全系列 PSU 規格比較 · AI 裝機瓦數試算工具"]
+        ],
+        cardsLed: [
+          ["OUTDOOR · IP66", "投射燈 / 感應燈", "IP66 感應投光燈 · 10W–200W 質感黑防水投射燈"],
+          ["ARCHITECTURAL", "崁燈 / 吸頂 / 平板燈", "50W 雪之光 · 18W 三防 · 42W 平板燈 · 全系列崁燈"],
+          ["COOLTECH® E27", "LED 燈泡 / 蠟燭燈", "5W / 10W / 13W / 18W 全鋁散熱超廣角 · E14 蠟燭燈"],
+          ["LINEAR TUBE", "T8 / T5 燈管", "T8 獨家鋁散熱 1–4 呎 · T5 一體式串接不斷光"],
+          ["COMMERCIAL SPOT", "軌道燈 / MR16 杯燈", "5W–13W 質感黑軌道燈 · 4W / 5W / 6W MR16 杯燈"],
+          ["INDUSTRIAL B2B", "工業 / 工程專案燈具", "IP66 投射燈 · 微波感應投光燈 · 商空平板燈"]
+        ]
+      },
+      en: {
+        tabPsu: "All Power Supplies (PSU)", tabLed: "All ECO LED Lighting",
+        viewPsu: "View All Power Supplies →", viewLed: "View All LED Lighting →",
+        cardsPsu: [
+          ["FLAGSHIP TITANIUM", "AIBARZA Titanium 1616W", "Made-in-Taiwan Dual Titanium · Full-Digital AI Workstation"],
+          ["ATX 3.1 GOLD", "SILENT G3 Gold Modular", "650W–1000W Black/White · Native 90° H++ · 7/10-Yr Warranty"],
+          ["80 PLUS GOLD", "SILENT GX3 Gold Direct", "650W–850W Dual Gold · Embossed Flat Cables · 5-Yr Warranty"],
+          ["80 PLUS BRONZE", "MEGA-B II Bronze PSU", "100% Japanese Capacitors · Mainstream Gaming · 5-Yr Warranty"],
+          ["JAPANESE CAPS", "ELITE II 500W / 600W", "Japanese Capacitors · Quiet FDB Fan · Universal AC Input"],
+          ["ALL POWER SUPPLIES", "All PSUs & Wattage Calculator", "Compare Full PSU Lineup · AI PC Wattage Calculator"]
+        ],
+        cardsLed: [
+          ["OUTDOOR · IP66", "Floodlights & Sensor Lights", "IP66 Microwave Sensor · 10W–200W Waterproof Floodlights"],
+          ["ARCHITECTURAL", "Downlights / Ceiling / Panel", "50W Snowlight · 18W IP55 · 42W Slim Panel · Downlights"],
+          ["COOLTECH® E27", "LED Bulbs & Candle Bulbs", "5W–18W All-Aluminum Wide-Angle · E14 Flame Candle"],
+          ["LINEAR TUBE", "T8 / T5 LED Tubes", "T8 Aluminum-Cooled 1–4ft · T5 Seamless-Link Batten"],
+          ["COMMERCIAL SPOT", "Track & MR16 Spotlights", "5W–13W Matte Black Track · 4W / 5W / 6W MR16 Spotlights"],
+          ["INDUSTRIAL B2B", "Industrial & Project Lighting", "IP66 Floodlights · Radar Garage Tubes · Commercial Panels"]
+        ]
+      },
+      ja: {
+        tabPsu: "電源ユニット (PSU) 全製品", tabLed: "ECO LED 照明全製品",
+        viewPsu: "すべての電源ユニットを見る →", viewLed: "すべての LED 照明を見る →",
+        cardsPsu: [
+          ["FLAGSHIP TITANIUM", "AIBARZA Titanium 1616W", "台湾製デュアル Titanium · AI ワークステーション旗艦"],
+          ["ATX 3.1 GOLD", "SILENT G3 Gold フルモジュラー", "650W–1000W 白黒展開 · 90° H++ · 7年/10年保証"],
+          ["80 PLUS GOLD", "SILENT GX3 Gold 直付け", "650W–850W Wゴールド認証 · エンボスフラットケーブル"],
+          ["80 PLUS BRONZE", "MEGA-B II Bronze 電源", "オール日本製コンデンサ · ゲーミング定番 · 5年保証"],
+          ["JAPANESE CAPS", "ELITE II 500W / 600W", "日本製コンデンサ · 静音 FDB ファン搭載"],
+          ["ALL POWER SUPPLIES", "電源一覧＆容量計算ツール", "全モデルスペック比較 · PC 電源容量シミュレーター"]
+        ],
+        cardsLed: [
+          ["OUTDOOR · IP66", "投光器 / センサーライト", "IP66 マイクロ波センサー · 10W–200W 防水投光器"],
+          ["ARCHITECTURAL", "ダウンライト / シーリング / パネル", "50W 調光シーリング · 18W 防水 · 42W 薄型パネル"],
+          ["COOLTECH® E27", "LED 電球 / シャンデリア球", "5W–18W 全アルミ広配光 · E14 ロウソク型"],
+          ["LINEAR TUBE", "T8 / T5 LED 直管", "T8 アルミ放熱 1–4尺 · T5 シームレス連結バー"],
+          ["COMMERCIAL SPOT", "ダクトレール / MR16 スポット", "5W–13W スポットライト · 4W / 5W / 6W MR16"],
+          ["INDUSTRIAL B2B", "産業・法人プロジェクト照明", "IP66 投光器 · 駐車場用レーダー管 · オフィスパネル"]
+        ]
+      },
+      de: {
+        tabPsu: "Alle PC-Netzteile (PSU)", tabLed: "Alle ECO LED-Leuchten",
+        viewPsu: "Alle Netzteile ansehen →", viewLed: "Alle LED-Leuchten ansehen →",
+        cardsPsu: [
+          ["FLAGSHIP TITANIUM", "AIBARZA Titanium 1616W", "Made in Taiwan Dual-Titanium · KI-Workstation-Flaggschiff"],
+          ["ATX 3.1 GOLD", "SILENT G3 Gold Vollmodular", "650W–1000W Schwarz/Weiß · 90° H++ · 7/10 Jahre Garantie"],
+          ["80 PLUS GOLD", "SILENT GX3 Gold Direkt", "650W–850W Dual-Gold · Geprägte Flachkabel · 5 J. Garantie"],
+          ["80 PLUS BRONZE", "MEGA-B II Bronze Netzteil", "100% Japanische Kondensatoren · Gaming · 5 J. Garantie"],
+          ["JAPANESE CAPS", "ELITE II 500W / 600W", "Japanische Kondensatoren · Leiser FDB-Lüfter"],
+          ["ALL POWER SUPPLIES", "Alle Netzteile & Watt-Rechner", "PSU-Spezifikationsvergleich · KI-PC-Leistungsrechner"]
+        ],
+        cardsLed: [
+          ["OUTDOOR · IP66", "Fluter & Sensorleuchten", "IP66 Mikrowellensensor · 10W–200W Außenfluter"],
+          ["ARCHITECTURAL", "Downlights / Decken / Panels", "50W Snowlight · 18W IP55 · 42W Slim-Panel · Einbauleuchten"],
+          ["COOLTECH® E27", "LED-Lampen & Kerzen", "5W–18W Voll-Alu Weitwinkel · E14 LED-Kerze"],
+          ["LINEAR TUBE", "T8 / T5 LED-Röhren", "T8 Alu-gekühlt 1–4ft · T5 Nahtlos-Lichtleiste"],
+          ["COMMERCIAL SPOT", "Stromschienen & MR16 Spots", "5W–13W Schienenstrahler · 4W / 5W / 6W MR16"],
+          ["INDUSTRIAL B2B", "Gewerbe & Projektbeleuchtung", "IP66 Fluter · Tiefgaragen-Radarröhren · Büropanels"]
+        ]
+      },
+      fr: {
+        tabPsu: "Toutes les Alimentations (PSU)", tabLed: "Tout l'Éclairage LED ECO",
+        viewPsu: "Voir toutes les alimentations →", viewLed: "Voir tout l'éclairage LED →",
+        cardsPsu: [
+          ["FLAGSHIP TITANIUM", "AIBARZA Titanium 1616W", "Dual-Titanium Taïwan · Station de travail IA"],
+          ["ATX 3.1 GOLD", "SILENT G3 Gold Modulaire", "650W–1000W Noir/Blanc · 90° H++ · Garantie 7/10 ans"],
+          ["80 PLUS GOLD", "SILENT GX3 Gold Direct", "650W–850W Double Or · Câbles plats · Garantie 5 ans"],
+          ["80 PLUS BRONZE", "MEGA-B II Bronze", "Condensateurs japonais · Gaming · Garantie 5 ans"],
+          ["JAPANESE CAPS", "ELITE II 500W / 600W", "Condensateurs japonais · Ventilateur FDB silencieux"],
+          ["ALL POWER SUPPLIES", "Gamme PSU & Calculateur", "Comparatif complet · Calculateur de puissance PC"]
+        ],
+        cardsLed: [
+          ["OUTDOOR · IP66", "Projecteurs & Détecteurs", "Capteur micro-ondes IP66 · Projecteurs 10W–200W"],
+          ["ARCHITECTURAL", "Spots / Plafonniers / Dalles", "Snowlight 50W · Étanche 18W · Dalle 42W · Encastrés"],
+          ["COOLTECH® E27", "Ampoules & Bougies LED", "5W–18W Alu Grand Angle · Bougie E14"],
+          ["LINEAR TUBE", "Tubes LED T8 / T5", "T8 Aluminium 1–4ft · Réglette T5 Raccordable"],
+          ["COMMERCIAL SPOT", "Rails & Spots MR16", "Projecteurs sur rail 5W–13W · Spots MR16 4W–6W"],
+          ["INDUSTRIAL B2B", "Éclairage Pro & Industriel", "Projecteurs IP66 · Tubes Radar Parking · Dalles Bureau"]
+        ]
+      },
+      es: {
+        tabPsu: "Todas las Fuentes (PSU)", tabLed: "Toda la Iluminación LED ECO",
+        viewPsu: "Ver todas las fuentes →", viewLed: "Ver toda la iluminación LED →",
+        cardsPsu: [
+          ["FLAGSHIP TITANIUM", "AIBARZA Titanium 1616W", "Dual Titanium Taiwán · Estación IA Insignia"],
+          ["ATX 3.1 GOLD", "SILENT G3 Gold Modular", "650W–1000W Negro/Blanco · 90° H++ · 7/10 años garantía"],
+          ["80 PLUS GOLD", "SILENT GX3 Gold Directo", "650W–850W Doble Oro · Cables planos · 5 años garantía"],
+          ["80 PLUS BRONZE", "MEGA-B II Bronze", "Condensadores japoneses · Gaming · 5 años garantía"],
+          ["JAPANESE CAPS", "ELITE II 500W / 600W", "Condensadores japoneses · Ventilador FDB silencioso"],
+          ["ALL POWER SUPPLIES", "Catálogo PSU y Calculadora", "Comparativa completa · Calculadora de vatios PC"]
+        ],
+        cardsLed: [
+          ["OUTDOOR · IP66", "Focos y Sensores IP66", "Sensor microondas IP66 · Proyectores 10W–200W"],
+          ["ARCHITECTURAL", "Empotrables / Plafones / Paneles", "Snowlight 50W · IP55 18W · Panel 42W · Downlights"],
+          ["COOLTECH® E27", "Bombillas y Velas LED", "5W–18W Aluminio Gran Angular · Vela E14"],
+          ["LINEAR TUBE", "Tubos LED T8 / T5", "T8 Aluminio 1–4ft · Regleta T5 Enlazable"],
+          ["COMMERCIAL SPOT", "Carriles y Focos MR16", "Focos de carril 5W–13W · MR16 4W / 5W / 6W"],
+          ["INDUSTRIAL B2B", "Iluminación Industrial B2B", "Proyectores IP66 · Tubos Radar Garaje · Paneles"]
+        ]
+      },
+      it: {
+        tabPsu: "Tutti gli Alimentatori (PSU)", tabLed: "Tutta l'Illuminazione LED ECO",
+        viewPsu: "Vedi tutti gli alimentatori →", viewLed: "Vedi tutta l'illuminazione LED →",
+        cardsPsu: [
+          ["FLAGSHIP TITANIUM", "AIBARZA Titanium 1616W", "Dual Titanium Taiwan · Workstation AI Ammiraglia"],
+          ["ATX 3.1 GOLD", "SILENT G3 Gold Modulare", "650W–1000W Nero/Bianco · 90° H++ · Garanzia 7/10 anni"],
+          ["80 PLUS GOLD", "SILENT GX3 Gold Diretto", "650W–850W Doppio Oro · Cavi piatti · Garanzia 5 anni"],
+          ["80 PLUS BRONZE", "MEGA-B II Bronze", "Condensatori giapponesi · Gaming · Garanzia 5 anni"],
+          ["JAPANESE CAPS", "ELITE II 500W / 600W", "Condensatori giapponesi · Ventola FDB silenziosa"],
+          ["ALL POWER SUPPLIES", "Catalogo PSU e Calcolatore", "Confronto gamma PSU · Calcolatore watt PC"]
+        ],
+        cardsLed: [
+          ["OUTDOOR · IP66", "Fari e Sensori IP66", "Sensore microonde IP66 · Fari esterni 10W–200W"],
+          ["ARCHITECTURAL", "Faretti / Plafoniere / Pannelli", "Snowlight 50W · IP55 18W · Pannello 42W · Downlight"],
+          ["COOLTECH® E27", "Lampadine e Candele LED", "5W–18W Alluminio Grandangolo · Candela E14"],
+          ["LINEAR TUBE", "Tubi LED T8 / T5", "T8 Alluminio 1–4ft · Barra T5 Collegabile"],
+          ["COMMERCIAL SPOT", "Binari e Faretti MR16", "Faretti su binario 5W–13W · MR16 4W / 5W / 6W"],
+          ["INDUSTRIAL B2B", "Illuminazione Industriale B2B", "Fari IP66 · Tubi Radar Garage · Pannelli Ufficio"]
+        ]
+      }
+    };
+    const mg = MEGA_I18N[currentLang] || MEGA_I18N.en;
     mega.classList.add("kq-unified-mega");
     mega.innerHTML = `
       <div class="container">
         <div class="kq-mega-tabs">
           <div class="kq-mega-tab-group">
-            <button type="button" class="kq-mega-tab active" data-kq-mega="psu">電源供應器 PSU 全系列</button>
-            <button type="button" class="kq-mega-tab" data-kq-mega="led">LED 節能照明全系列</button>
+            <button type="button" class="kq-mega-tab active" data-kq-mega="psu">${mg.tabPsu}</button>
+            <button type="button" class="kq-mega-tab" data-kq-mega="led">${mg.tabLed}</button>
           </div>
-          <a href="${psuPage}" id="kqMegaViewAllLink" style="color:${accent};font-size:0.84rem;font-weight:700;text-decoration:none;">瀏覽全部電源供應器 →</a>
+          <a href="${psuPage}" id="kqMegaViewAllLink" style="color:${accent};font-size:0.84rem;font-weight:700;text-decoration:none;">${mg.viewPsu}</a>
         </div>
         <div class="kq-mega-grid" id="kqMegaPsuGrid">
           <a href="${prodPage}?id=aibarza-1616" class="kq-mega-card">
             <img src="assets/composites/rog-aibarza.jpg?v=32" alt="AIBARZA 1616W" class="kq-mega-thumb" />
-            <div class="kq-mega-info"><em>FLAGSHIP TITANIUM</em><strong>AIBARZA 鈦金牌 1616W</strong><span>MIT 台灣製造雙鈦金 · 全數位 AI 工作站旗艦</span></div>
+            <div class="kq-mega-info"><em>${mg.cardsPsu[0][0]}</em><strong>${mg.cardsPsu[0][1]}</strong><span>${mg.cardsPsu[0][2]}</span></div>
           </a>
           <a href="${prodPage}?id=silent-g3" class="kq-mega-card">
             <img src="assets/composites/rog-silent-g3-dual.jpg?v=27" alt="SILENT G3" class="kq-mega-thumb" />
-            <div class="kq-mega-info"><em>ATX 3.1 GOLD</em><strong>SILENT G3 金牌全模組</strong><span>650W–1000W 黑白雙色 · 原生 90° H++ · 7 年 / 10 年保固</span></div>
+            <div class="kq-mega-info"><em>${mg.cardsPsu[1][0]}</em><strong>${mg.cardsPsu[1][1]}</strong><span>${mg.cardsPsu[1][2]}</span></div>
           </a>
           <a href="${prodPage}?id=silent-gx3" class="kq-mega-card">
             <img src="assets/composites/rog-silent-gx3.jpg?v=71" alt="SILENT GX3" class="kq-mega-thumb" />
-            <div class="kq-mega-info"><em>80 PLUS GOLD</em><strong>SILENT GX3 金牌直出壓紋線</strong><span>650W–850W 雙金認證 · 黑白雙色直出壓紋線 · 5 年保固</span></div>
+            <div class="kq-mega-info"><em>${mg.cardsPsu[2][0]}</em><strong>${mg.cardsPsu[2][1]}</strong><span>${mg.cardsPsu[2][2]}</span></div>
           </a>
           <a href="${prodPage}?id=mega-b2" class="kq-mega-card">
             <img src="assets/composites/rog-mega-b2.jpg?v=1" alt="MEGA-B II" class="kq-mega-thumb" />
-            <div class="kq-mega-info"><em>80 PLUS BRONZE</em><strong>MEGA-B II 銅牌電源</strong><span>全日系電解電容主流電競首選 · 5 年原廠保固</span></div>
+            <div class="kq-mega-info"><em>${mg.cardsPsu[3][0]}</em><strong>${mg.cardsPsu[3][1]}</strong><span>${mg.cardsPsu[3][2]}</span></div>
           </a>
           <a href="${prodPage}?id=elite-series" class="kq-mega-card">
             <img src="assets/official/psu-elite.jpg?v=69" alt="ELITE II" class="kq-mega-thumb" />
-            <div class="kq-mega-info"><em>JAPANESE CAPS</em><strong>ELITE II 500W / 600W</strong><span>日本電容高穩定裝機電源 · 全電壓靜音溫控</span></div>
+            <div class="kq-mega-info"><em>${mg.cardsPsu[4][0]}</em><strong>${mg.cardsPsu[4][1]}</strong><span>${mg.cardsPsu[4][2]}</span></div>
           </a>
           <a href="${psuPage}" class="kq-mega-card">
-            <img src="assets/composites/banner-silent-g3-hero.jpg?v=1" alt="全部 PSU 總覽" class="kq-mega-thumb" />
-            <div class="kq-mega-info"><em>ALL POWER SUPPLIES</em><strong>檢視全部電源與瓦數試算</strong><span>全系列 PSU 規格比較 · AI 裝機瓦數試算工具</span></div>
+            <img src="assets/composites/banner-silent-g3-hero.jpg?v=1" alt="All PSUs" class="kq-mega-thumb" />
+            <div class="kq-mega-info"><em>${mg.cardsPsu[5][0]}</em><strong>${mg.cardsPsu[5][1]}</strong><span>${mg.cardsPsu[5][2]}</span></div>
           </a>
         </div>
         <div class="kq-mega-grid" id="kqMegaLedGrid" style="display:none;">
           <a href="${ledPage}#sub=flood" class="kq-mega-card">
-            <img src="assets/composites/white/led-flood-desk.jpg?v=21" alt="投射燈" class="kq-mega-thumb is-white" />
-            <div class="kq-mega-info"><em>OUTDOOR · IP66</em><strong>投射燈 / 感應燈</strong><span>IP66 感應投光燈 · 10W–200W 質感黑防水投射燈</span></div>
+            <img src="assets/composites/white/led-flood-desk.jpg?v=21" alt="Floodlights" class="kq-mega-thumb is-white" />
+            <div class="kq-mega-info"><em>${mg.cardsLed[0][0]}</em><strong>${mg.cardsLed[0][1]}</strong><span>${mg.cardsLed[0][2]}</span></div>
           </a>
           <a href="${ledPage}#sub=indoor" class="kq-mega-card">
-            <img src="assets/official/led-ceiling-50w-white.jpg?v=12" alt="吸頂與崁燈" class="kq-mega-thumb is-white" />
-            <div class="kq-mega-info"><em>ARCHITECTURAL</em><strong>崁燈 / 吸頂 / 平板燈</strong><span>50W 雪之光 · 18W 三防 · 42W 平板燈 · 全系列崁燈</span></div>
+            <img src="assets/official/led-ceiling-50w-white.jpg?v=12" alt="Ceiling" class="kq-mega-thumb is-white" />
+            <div class="kq-mega-info"><em>${mg.cardsLed[1][0]}</em><strong>${mg.cardsLed[1][1]}</strong><span>${mg.cardsLed[1][2]}</span></div>
           </a>
           <a href="${ledPage}#sub=bulb" class="kq-mega-card">
-            <img src="assets/composites/white/led-bulb-desk.jpg?v=67" alt="LED 燈泡" class="kq-mega-thumb is-white" />
-            <div class="kq-mega-info"><em>COOLTECH® E27</em><strong>LED 燈泡 / 蠟燭燈</strong><span>5W / 10W / 13W / 18W 全鋁散熱超廣角 · E14 蠟燭燈</span></div>
+            <img src="assets/composites/white/led-bulb-desk.jpg?v=67" alt="LED Bulbs" class="kq-mega-thumb is-white" />
+            <div class="kq-mega-info"><em>${mg.cardsLed[2][0]}</em><strong>${mg.cardsLed[2][1]}</strong><span>${mg.cardsLed[2][2]}</span></div>
           </a>
           <a href="${ledPage}#sub=tube" class="kq-mega-card">
-            <img src="assets/official/led-t8-4ft.jpg?v=2" alt="T8 T5 燈管" class="kq-mega-thumb is-white" />
-            <div class="kq-mega-info"><em>LINEAR TUBE</em><strong>T8 / T5 燈管</strong><span>T8 獨家鋁散熱 1–4 呎 · T5 一體式串接不斷光</span></div>
+            <img src="assets/official/led-t8-4ft.jpg?v=2" alt="T8 T5 Tubes" class="kq-mega-thumb is-white" />
+            <div class="kq-mega-info"><em>${mg.cardsLed[3][0]}</em><strong>${mg.cardsLed[3][1]}</strong><span>${mg.cardsLed[3][2]}</span></div>
           </a>
           <a href="${ledPage}#sub=track" class="kq-mega-card">
-            <img src="assets/official/led-track.jpg?v=2" alt="軌道燈 MR16" class="kq-mega-thumb is-white" />
-            <div class="kq-mega-info"><em>COMMERCIAL SPOT</em><strong>軌道燈 / MR16 杯燈</strong><span>5W–13W 質感黑軌道燈 · 4W / 5W / 6W MR16 杯燈</span></div>
+            <img src="assets/official/led-track.jpg?v=2" alt="Track MR16" class="kq-mega-thumb is-white" />
+            <div class="kq-mega-info"><em>${mg.cardsLed[4][0]}</em><strong>${mg.cardsLed[4][1]}</strong><span>${mg.cardsLed[4][2]}</span></div>
           </a>
           <a href="${ledPage}#sub=project" class="kq-mega-card">
-            <img src="assets/official/led-flood-std-50w-white.jpg?v=10" alt="工業專案" class="kq-mega-thumb is-white" />
-            <div class="kq-mega-info"><em>INDUSTRIAL B2B</em><strong>工業 / 工程專案燈具</strong><span>IP66 投射燈 · 微波感應投光燈 · 商空平板燈</span></div>
+            <img src="assets/official/led-flood-std-50w-white.jpg?v=10" alt="Industrial" class="kq-mega-thumb is-white" />
+            <div class="kq-mega-info"><em>${mg.cardsLed[5][0]}</em><strong>${mg.cardsLed[5][1]}</strong><span>${mg.cardsLed[5][2]}</span></div>
           </a>
         </div>
       </div>
     `;
 
-    // Top navbar keeps direct links (電源供應器 / LED 照明) without injecting a separate 產品分類 button
     const megaTrigger = document.getElementById("megaTriggerBtn");
 
     const switchMegaTab = (tab) => {
@@ -5248,7 +5390,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const allLink = document.getElementById("kqMegaViewAllLink");
       if (allLink) {
         allLink.href = tab === "psu" ? psuPage : ledPage;
-        allLink.textContent = tab === "psu" ? "瀏覽全部電源供應器 →" : "瀏覽全部 LED 照明 →";
+        allLink.textContent = tab === "psu" ? mg.viewPsu : mg.viewLed;
       }
     };
 
