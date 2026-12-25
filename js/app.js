@@ -3750,6 +3750,51 @@ function applyLanguage() {
 
   renderCatalog();
   calculatePSU();
+  // Dynamic 7-language <title> localization for core pages
+  (function syncDocTitle() {
+    const path = (window.location.pathname || "").toLowerCase();
+    const L = currentLang || "zh";
+    if (path.endsWith("/") || path.endsWith("index.html") || path.endsWith("rog.html") || path.endsWith("classic.html")) {
+      const T = {
+        zh: "Kiss Quiet 凱斯克 | 電源供應器 × LED 節能照明",
+        en: "Kiss Quiet | ATX 3.1 Power Supplies & ECO LED Lighting",
+        ja: "Kiss Quiet | ATX 3.1 電源ユニット × ECO LED 照明",
+        de: "Kiss Quiet | ATX 3.1 Netzteile & ECO LED-Beleuchtung",
+        fr: "Kiss Quiet | Alimentations ATX 3.1 & Éclairage LED ECO",
+        es: "Kiss Quiet | Fuentes ATX 3.1 e Iluminación LED ECO",
+        it: "Kiss Quiet | Alimentatori ATX 3.1 & Illuminazione LED ECO"
+      };
+      document.title = T[L] || T.en;
+    } else if (path.includes("rog-psu") || path.endsWith("/psu") || path.endsWith("/psu.html")) {
+      const T = {
+        zh: "電源供應器全系列 | Kiss Quiet 凱斯克",
+        en: "Power Supply Lineup | Kiss Quiet",
+        ja: "電源ユニット製品一覧 | Kiss Quiet",
+        de: "Netzteil-Lineup | Kiss Quiet",
+        fr: "Gamme Alimentations PC | Kiss Quiet",
+        es: "Catálogo de Fuentes PSU | Kiss Quiet",
+        it: "Gamma Alimentatori PC | Kiss Quiet"
+      };
+      document.title = T[L] || T.en;
+    } else if (path.includes("rog-led") || path.endsWith("/led") || path.endsWith("/led.html")) {
+      const T = {
+        zh: "LED 節能照明全系列 | Kiss Quiet 凱斯克",
+        en: "ECO LED Lighting Lineup | Kiss Quiet",
+        ja: "ECO LED 照明製品一覧 | Kiss Quiet",
+        de: "ECO LED-Beleuchtung | Kiss Quiet",
+        fr: "Gamme Éclairage LED ECO | Kiss Quiet",
+        es: "Iluminación LED ECO | Kiss Quiet",
+        it: "Illuminazione LED ECO | Kiss Quiet"
+      };
+      document.title = T[L] || T.en;
+    } else if (path.includes("rog-product") || path.endsWith("/product") || path.endsWith("/product.html")) {
+      const pNameEl = document.getElementById("rogPdpTitle") || document.getElementById("pdpTitle");
+      if (pNameEl && pNameEl.textContent.trim()) {
+        document.title = `${pNameEl.textContent.trim()} | Kiss Quiet`;
+      }
+    }
+  })();
+
   if (window.kqLocalizeDom) window.kqLocalizeDom(currentLang);
   if (window.kqLocalizeLedUi) window.kqLocalizeLedUi(currentLang);
 }

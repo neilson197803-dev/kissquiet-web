@@ -215,7 +215,7 @@
         "4. Distributors, System Integrators & OEM / ODM Projects",
         "5. Advanced Hardware & High-Wattage Practical Tips"
       ],
-      footer: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Hotline: +886-2-89701310 / 20 ｜ <a href="contact.html" style="color:#38bdf8;">Global &amp; OEM Inquiry</a> ｜ <a href="returns.html" style="color:#a1a1aa;">Warranty Policy</a>'
+      footer: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Hotline: +886-2-89701310 / 20 ｜ <a href="contact.html" style="color:#38bdf8;">Global &amp; OEM Inquiry</a> ｜ <a href="contact.html?tab=warranty" style="color:#a1a1aa;">Warranty Policy</a>'
     },
     ja: {
       htmlLang: "ja",
@@ -251,7 +251,7 @@
       btnShop: "地域代理店へ問合",
       btnDeep: ["ELITE II 詳細", "MEGA-B II 詳細", "SILENT GX3 詳細", "SILENT G3 詳細", "ARES Platinum 詳細", "AIBARZA 1616W 詳細"],
       btnDeep2: ["お問い合わせ", "お問い合わせ", "コスパ特集", "750W/850W 特集", "法人・案件相談", "AI ワークステーション相談"],
-      footer: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ TEL: +886-2-89701310 / 20 ｜ <a href="contact.html" style="color:#38bdf8;">法人・OEM お問い合わせ</a> ｜ <a href="returns.html" style="color:#a1a1aa;">保証ポリシー</a>'
+      footer: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ TEL: +886-2-89701310 / 20 ｜ <a href="contact.html" style="color:#38bdf8;">法人・OEM お問い合わせ</a> ｜ <a href="contact.html?tab=warranty" style="color:#a1a1aa;">保証ポリシー</a>'
     },
     de: {
       htmlLang: "de",
@@ -279,7 +279,7 @@
       btnShop: "Preisanfrage",
       btnDeep: ["ELITE II ansehen", "MEGA-B II ansehen", "SILENT GX3 ansehen", "SILENT G3 ansehen", "ARES Platinum ansehen", "AIBARZA 1616W ansehen"],
       btnDeep2: ["Preisanfrage", "Preisanfrage", "Einsteiger-Guide", "750W/850W Guide", "Projektanfrage", "AI-Projektanfrage"],
-      footer: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Hotline: +886-2-89701310 / 20 ｜ <a href="contact.html" style="color:#38bdf8;">EU / B2B Anfrage</a> ｜ <a href="returns.html" style="color:#a1a1aa;">Garantiebedingungen</a>'
+      footer: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Hotline: +886-2-89701310 / 20 ｜ <a href="contact.html" style="color:#38bdf8;">EU / B2B Anfrage</a> ｜ <a href="contact.html?tab=warranty" style="color:#a1a1aa;">Garantiebedingungen</a>'
     },
     fr: {
       htmlLang: "fr",
@@ -307,7 +307,7 @@
       btnShop: "Devis Régional",
       btnDeep: ["Découvrir ELITE II", "Découvrir MEGA-B II", "Découvrir SILENT GX3", "Découvrir SILENT G3", "Découvrir ARES Platinum", "Découvrir AIBARZA 1616W"],
       btnDeep2: ["Devis Régional", "Devis Régional", "Guide Éco", "Guide 750W/850W", "Demande Projet", "Projet Station IA"],
-      footer: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Tél : +886-2-89701310 / 20 ｜ <a href="contact.html" style="color:#38bdf8;">Contact UE &amp; OEM</a> ｜ <a href="returns.html" style="color:#a1a1aa;">Garantie</a>'
+      footer: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Tél : +886-2-89701310 / 20 ｜ <a href="contact.html" style="color:#38bdf8;">Contact UE &amp; OEM</a> ｜ <a href="contact.html?tab=warranty" style="color:#a1a1aa;">Garantie</a>'
     },
     es: {
       htmlLang: "es",
@@ -335,7 +335,7 @@
       btnShop: "Cotizar",
       btnDeep: ["Ver ELITE II", "Ver MEGA-B II", "Ver SILENT GX3", "Ver SILENT G3", "Ver ARES Platinum", "Ver AIBARZA 1616W"],
       btnDeep2: ["Cotizar", "Cotizar", "Guía Económica", "Guía 750W/850W", "Cotizar Proyecto", "Cotizar Estación IA"],
-      footer: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Tel: +886-2-89701310 / 20 ｜ <a href="contact.html" style="color:#38bdf8;">Contacto Global y OEM</a> ｜ <a href="returns.html" style="color:#a1a1aa;">Garantía</a>'
+      footer: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Tel: +886-2-89701310 / 20 ｜ <a href="contact.html" style="color:#38bdf8;">Contacto Global y OEM</a> ｜ <a href="contact.html?tab=warranty" style="color:#a1a1aa;">Garantía</a>'
     },
     it: {
       htmlLang: "it",
@@ -363,7 +363,7 @@
       btnShop: "Richiedi Quotazione",
       btnDeep: ["Scopri ELITE II", "Scopri MEGA-B II", "Scopri SILENT GX3", "Scopri SILENT G3", "Scopri ARES Platinum", "Scopri AIBARZA 1616W"],
       btnDeep2: ["Richiedi Quotazione", "Richiedi Quotazione", "Guida Entry", "Guida 750W/850W", "Richiedi Preventivo", "Preventivo AI"],
-      footer: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Tel: +886-2-89701310 / 20 ｜ <a href="contact.html" style="color:#38bdf8;">Contatti UE &amp; OEM</a> ｜ <a href="returns.html" style="color:#a1a1aa;">Garanzia</a>'
+      footer: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Tel: +886-2-89701310 / 20 ｜ <a href="contact.html" style="color:#38bdf8;">Contatti UE &amp; OEM</a> ｜ <a href="contact.html?tab=warranty" style="color:#a1a1aa;">Garanzia</a>'
     }
   };
 
