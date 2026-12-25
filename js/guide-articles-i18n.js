@@ -20,12 +20,12 @@
   };
 
   const FOOTER = {
-    en: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Hotline: +886-2-89701310 / 20 ｜ <a href="contact.html">Global &amp; OEM Inquiry</a> ｜ <a href="where-to-buy.html">Where to Buy</a> ｜ <a href="returns.html">Warranty Policy</a>',
-    ja: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ TEL: +886-2-89701310 / 20 ｜ <a href="contact.html">法人・OEM お問い合わせ</a> ｜ <a href="where-to-buy.html">販売拠点</a> ｜ <a href="returns.html">保証ポリシー</a>',
-    de: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Hotline: +886-2-89701310 / 20 ｜ <a href="contact.html">EU &amp; OEM Anfrage</a> ｜ <a href="where-to-buy.html">Bezugsquellen</a> ｜ <a href="returns.html">Garantie</a>',
-    fr: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Tél : +886-2-89701310 / 20 ｜ <a href="contact.html">Contact UE &amp; OEM</a> ｜ <a href="where-to-buy.html">Où acheter</a> ｜ <a href="returns.html">Garantie</a>',
-    es: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Tel: +886-2-89701310 / 20 ｜ <a href="contact.html">Contacto Global y OEM</a> ｜ <a href="where-to-buy.html">Dónde comprar</a> ｜ <a href="returns.html">Garantía</a>',
-    it: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Tel: +886-2-89701310 / 20 ｜ <a href="contact.html">Contatti UE &amp; OEM</a> ｜ <a href="where-to-buy.html">Dove acquistare</a> ｜ <a href="returns.html">Garanzia</a>'
+    en: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Hotline: +886-2-89701310 / 20 ｜ <a href="contact.html">Global &amp; OEM Inquiry</a> ｜ <a href="where-to-buy.html">Where to Buy</a> ｜ <a href="contact.html?tab=warranty">Warranty Policy</a>',
+    ja: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ TEL: +886-2-89701310 / 20 ｜ <a href="contact.html">法人・OEM お問い合わせ</a> ｜ <a href="where-to-buy.html">販売拠点</a> ｜ <a href="contact.html?tab=warranty">保証ポリシー</a>',
+    de: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Hotline: +886-2-89701310 / 20 ｜ <a href="contact.html">EU &amp; OEM Anfrage</a> ｜ <a href="where-to-buy.html">Bezugsquellen</a> ｜ <a href="contact.html?tab=warranty">Garantie</a>',
+    fr: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Tél : +886-2-89701310 / 20 ｜ <a href="contact.html">Contact UE &amp; OEM</a> ｜ <a href="where-to-buy.html">Où acheter</a> ｜ <a href="contact.html?tab=warranty">Garantie</a>',
+    es: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Tel: +886-2-89701310 / 20 ｜ <a href="contact.html">Contacto Global y OEM</a> ｜ <a href="where-to-buy.html">Dónde comprar</a> ｜ <a href="contact.html?tab=warranty">Garantía</a>',
+    it: '© 2026 Kiss Quiet (Maxux Technology Co., Ltd.) ｜ Tel: +886-2-89701310 / 20 ｜ <a href="contact.html">Contatti UE &amp; OEM</a> ｜ <a href="where-to-buy.html">Dove acquistare</a> ｜ <a href="contact.html?tab=warranty">Garanzia</a>'
   };
 
   const PAGE_DATA = {

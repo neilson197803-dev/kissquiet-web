@@ -705,16 +705,121 @@
               es: ["3CJohn · Reseña", "XFastest · Prensa", "3CJohn · Reseña", "Dcard · Reseña", "Mobile01 · Reseña", "Bahamut · Reseña"],
               it: ["3CJohn · Test", "XFastest · Stampa", "3CJohn · Test", "Dcard · Test", "Mobile01 · Test", "Bahamut · Test"]
             };
+            var revMore = {
+              en: ["Read Full Review on 3CJohn →", "Read Press Release on XFastest →", "Read Full Review on 3CJohn →", "View Post on Dcard →", "View Review on Mobile01 →", "View Review on Bahamut →"],
+              ja: ["3CJohn で詳細レビューを読む →", "XFastest プレス記事を読む →", "3CJohn で詳細レビューを読む →", "Dcard の投稿を見る →", "Mobile01 でレビューを見る →", "Bahamut でレビューを見る →"],
+              de: ["Testbericht auf 3CJohn lesen →", "Pressemeldung auf XFastest →", "Testbericht auf 3CJohn lesen →", "Beitrag auf Dcard ansehen →", "Test auf Mobile01 ansehen →", "Test auf Bahamut ansehen →"],
+              fr: ["Lire le test sur 3CJohn →", "Lire l'article sur XFastest →", "Lire le test sur 3CJohn →", "Voir le post sur Dcard →", "Voir le test sur Mobile01 →", "Voir le test sur Bahamut →"],
+              es: ["Leer reseña en 3CJohn →", "Leer nota en XFastest →", "Leer reseña en 3CJohn →", "Ver publicación en Dcard →", "Ver reseña en Mobile01 →", "Ver reseña en Bahamut →"],
+              it: ["Leggi la recensione su 3CJohn →", "Leggi l'articolo su XFastest →", "Leggi la recensione su 3CJohn →", "Vedi post su Dcard →", "Vedi recensione su Mobile01 →", "Vedi recensione su Bahamut →"]
+            };
+            var revTitles = {
+              ja: [
+                "[3CJohn レビュー] Kiss Quiet SILENT GX3 650W 80 PLUS Gold 電源：高コスパ主力モデル",
+                "[XFastest 報道] Kiss Quiet Silent GX3 正式登場！ATX 3.1・PCIe 5.1・30mV未満低リップル",
+                "[3CJohn レビュー] Kiss Quiet Silent G3 750W ATX 3.1 フルモジュラー Gold：静冷・安定出力",
+                "[Dcard 3C] Kiss Quiet SILENT G3 850W ピュアホワイト フルモジュラー ATX 3.1 実機レビュー",
+                "[Mobile01 レビュー] 新星電源！Kiss Quiet Silent G3 850W ホワイトモデル開封レビュー",
+                "[Bahamut レビュー] Kiss Quiet Silent G3 750W ATX 3.1 フルモジュラー電源 実測レポート"
+              ],
+              de: [
+                "[3CJohn Test] Kiss Quiet SILENT GX3 650W 80 PLUS Gold Netzteil — Preis-Leistungs-Tipp",
+                "[XFastest News] Kiss Quiet Silent GX3 startet mit ATX 3.1, PCIe 5.1 & <30mV Restwelligkeit",
+                "[3CJohn Test] Kiss Quiet Silent G3 750W ATX 3.1 Vollmodular Gold — Leise & Kühl",
+                "[Dcard 3C] Kiss Quiet SILENT G3 850W Reinweiß Vollmodular ATX 3.1 Gold Praxisbericht",
+                "[Mobile01 Test] Aufsteiger bei Netzteilen — Kiss Quiet Silent G3 850W Weiß Unboxing",
+                "[Bahamut Test] Kiss Quiet Silent G3 750W ATX 3.1 Vollmodulares Netzteil im Praxistest"
+              ],
+              fr: [
+                "[Test 3CJohn] Kiss Quiet SILENT GX3 650W 80 PLUS Gold — Excellent rapport qualité-prix",
+                "[Actu XFastest] Kiss Quiet Silent GX3 : ATX 3.1, PCIe 5.1 et ondulation <30mV",
+                "[Test 3CJohn] Kiss Quiet Silent G3 750W ATX 3.1 100% Modulaire Gold — Silencieuse & Frais",
+                "[Dcard 3C] Kiss Quiet SILENT G3 850W Blanc Pur Modulaire ATX 3.1 Gold",
+                "[Test Mobile01] Étoile montante — Déballage Kiss Quiet Silent G3 850W Blanc",
+                "[Test Bahamut] Kiss Quiet Silent G3 750W ATX 3.1 Modulaire — Test complet en charge"
+              ],
+              es: [
+                "[Reseña 3CJohn] Kiss Quiet SILENT GX3 650W 80 PLUS Gold — Gran valor de gama media",
+                "[Noticia XFastest] Kiss Quiet Silent GX3 llega con ATX 3.1, PCIe 5.1 y rizado <30mV",
+                "[Reseña 3CJohn] Kiss Quiet Silent G3 750W ATX 3.1 Modular Gold — Silenciosa y Estable",
+                "[Dcard 3C] Kiss Quiet SILENT G3 850W Blanco Puro Modular ATX 3.1 Gold",
+                "[Reseña Mobile01] Estrella emergente — Kiss Quiet Silent G3 850W Blanco Unboxing",
+                "[Reseña Bahamut] Kiss Quiet Silent G3 750W ATX 3.1 Modular — Prueba en carga real"
+              ],
+              it: [
+                "[Test 3CJohn] Kiss Quiet SILENT GX3 650W 80 PLUS Gold — Scelta ad alto valore",
+                "[News XFastest] Kiss Quiet Silent GX3 debutta con ATX 3.1, PCIe 5.1 e ripple <30mV",
+                "[Test 3CJohn] Kiss Quiet Silent G3 750W ATX 3.1 Modulare Gold — Silenziosa e Fresca",
+                "[Dcard 3C] Kiss Quiet SILENT G3 850W Bianco Puro Modulare ATX 3.1 Gold",
+                "[Test Mobile01] Astro nascente — Kiss Quiet Silent G3 850W Bianco Unboxing",
+                "[Test Bahamut] Kiss Quiet Silent G3 750W ATX 3.1 Modulare — Test completo sotto carico"
+              ]
+            };
+            var revDescs = {
+              ja: [
+                "ネイティブ 12V-2x6、DC-to-DC 安定回路、日本製 105°C 主コンデンサを備えた 650W Gold 実測レビュー。",
+                "2.2倍ピーク電力対応、ネイティブ 12V-2x6、30mV 未満の低リップルと 120mm FDB 静音ファン搭載を発表。",
+                "日本製コンデンサ100%、ハーフブリッジ LLC + DC-DC、ECO ゼロ回転とエンボスケーブルの分解・負荷テスト。",
+                "純白筐体・白エンボスケーブル、ネイティブ 12V-2x6 (H++)、FDB 静音ファンの実機ビルド検証。",
+                "オールホワイト外装とモジュラーケーブル、ATX 3.1 / PCIe 5.1 準拠および ECO ファン制御のコミュニティレビュー。",
+                "エンボスモジュラーケーブル、ネイティブ 12V-2x6 (600W) 端子、高負荷安定性を検証した詳細レビュー。"
+              ],
+              de: [
+                "Praxistest von 3CJohn: natives 12V-2x6, DC-to-DC-Spannungsstabilität und japanischer 105°C-Primärkondensator.",
+                "Offizielle Ankündigung: 2,2-fache Spitzenlast, natives 12V-2x6, <30mV Restwelligkeit & 120mm FDB-Lüfter.",
+                "Detailtest mit Teardown: 100% japanische Kondensatoren, Halbbrücken-LLC + DC-DC & ECO Zero-RPM.",
+                "Reinweißer Build-Test mit weißen Prägekabeln, nativem 12V-2x6 (H++) und leisen FDB-Lüfterlagern.",
+                "Community-Unboxing der weißen Vollmodular-Version mit ATX 3.1 / PCIe 5.1 & ECO-Lüftersteuerung.",
+                "Ausführlicher Lasttest auf Bahamut zu Prägekabeln, nativem 12V-2x6 (600W) und Spannungsstabilität."
+              ],
+              fr: [
+                "Test complet par 3CJohn : connecteur natif 12V-2x6, régulation DC-to-DC et condensateur japonais 105°C.",
+                "Lancement officiel : pointe 2,2x, 12V-2x6 natif, ondulation <30mV et ventilateur intelligent FDB 120mm.",
+                "Démontage et test en charge : 100% condensateurs japonais, LLC + DC-DC et mode ECO 0dB.",
+                "Montage full-white avec câbles gaufrés blancs, 12V-2x6 natif (H++) et ventilateur FDB silencieux.",
+                "Déballage communautaire mettant en avant la finition blanche, ATX 3.1 / PCIe 5.1 et le contrôle ECO.",
+                "Test détaillé sur Bahamut : câbles gaufrés modulaires, 12V-2x6 (600W) et stabilité sous forte charge."
+              ],
+              es: [
+                "Análisis de 3CJohn con 12V-2x6 nativo, regulación DC-to-DC y condensador primario japonés de 105°C.",
+                "Lanzamiento oficial: picos de 2.2x, 12V-2x6 nativo, rizado <30mV y ventilador FDB de 120mm.",
+                "Desmontaje y prueba de carga con condensadores 100% japoneses, LLC + DC-DC y ventilador ECO 0dB.",
+                "Montaje blanco puro con cables gofrados blancos, 12V-2x6 nativo (H++) y ventilador silencioso FDB.",
+                "Unboxing destacado por su acabado blanco, estándar ATX 3.1 / PCIe 5.1 y control térmico ECO.",
+                "Prueba detallada en Bahamut sobre cables modulares gofrados, 12V-2x6 (600W) y estabilidad en carga."
+              ],
+              it: [
+                "Recensione completa di 3CJohn con 12V-2x6 nativo, regolazione DC-to-DC e condensatore giapponese 105°C.",
+                "Lancio ufficiale: picchi 2,2x, 12V-2x6 nativo, ripple <30mV e ventola intelligente FDB da 120mm.",
+                "Teardown e test sotto carico con condensatori 100% giapponesi, LLC + DC-DC e ventola ECO Zero-RPM.",
+                "Build bianca con cavi goffrati bianchi, 12V-2x6 nativo (H++) e ventola silenziosa FDB.",
+                "Unboxing della community con scocca bianca, standard ATX 3.1 / PCIe 5.1 e controllo ECO.",
+                "Test approfondito su Bahamut su cavi modulari goffrati, 12V-2x6 (600W) e stabilità sotto carico."
+              ]
+            };
             var rb = revBadges[lang] || revBadges.en;
+            var rm = revMore[lang] || revMore.en;
+            var rt = revTitles[lang];
+            var rd = revDescs[lang];
             if (b) {
               if (!b.getAttribute("data-zh-orig")) b.setAttribute("data-zh-orig", b.textContent);
               b.textContent = rb[idx - 6] || b.textContent;
             }
-            if (t && t.getAttribute("data-en")) t.textContent = t.getAttribute("data-en");
-            if (d && d.getAttribute("data-en")) d.textContent = d.getAttribute("data-en");
-            if (m && m.getAttribute("data-en")) m.textContent = m.getAttribute("data-en");
+            if (t) t.textContent = (rt && rt[idx - 6]) || t.getAttribute("data-en") || t.textContent;
+            if (d) d.textContent = (rd && rd[idx - 6]) || d.getAttribute("data-en") || d.textContent;
+            if (m) m.textContent = rm[idx - 6] || m.getAttribute("data-en") || m.textContent;
           }
         });
+        var newsTitles = {
+          zh: "最新新聞與技術知識中心｜電源選購指南・LED 照明技術・FAQ｜Kiss Quiet 凱斯克",
+          en: "News & Technology Center | PSU & LED Engineering Guides | Kiss Quiet",
+          ja: "最新ニュース＆技術ナレッジセンター | Kiss Quiet",
+          de: "News & Technik-Wissenszentrum | Kiss Quiet",
+          fr: "Actualités & Centre Technique | Kiss Quiet",
+          es: "Centro de Noticias y Tecnología | Kiss Quiet",
+          it: "Centro Notizie e Tecnologia | Kiss Quiet"
+        };
+        document.title = newsTitles[lang] || newsTitles.en;
         var q5Img = document.getElementById("faqQ5Img");
         if (q5Img) q5Img.src = isZh ? "assets/composites/faq-q5-12v2x6-zh.jpg?v=1" : "assets/composites/faq-q5-12v2x6.jpg?v=1";
         var ft = document.querySelector(".nr-footer");
