@@ -1075,14 +1075,22 @@
     if (!prod || !lang || lang === "zh") return null;
     const kickers = STORY_KICKERS[lang] || STORY_KICKERS.en;
     const imgs = [];
+    const isCleanNonZhImg = (src) => {
+      if (!src || src.includes("/pdp/")) return false;
+      const s = src.toLowerCase();
+      return s.includes("-white") || s.includes("-whitebg") || s.includes("/composites/") || s.includes("-poster");
+    };
     const pushCleanImg = (src) => {
-      if (!src || src.includes("/pdp/")) return;
+      if (!isCleanNonZhImg(src)) return;
       if (imgs.indexOf(src) === -1) imgs.push(src);
     };
-    pushCleanImg(prod.imageDark);
     pushCleanImg(prod.imageWhite);
+    pushCleanImg(prod.imageDark);
     (prod.gallery || []).forEach(pushCleanImg);
-    if (!imgs.length && prod.imageDark) imgs.push(prod.imageDark);
+    if (!imgs.length) {
+      if (prod.imageWhite && !prod.imageWhite.includes("/pdp/")) imgs.push(prod.imageWhite);
+      else if (prod.imageDark && !prod.imageDark.includes("/pdp/")) imgs.push(prod.imageDark);
+    }
     if (!imgs.length) return null;
 
     const hl = (locPdp && locPdp.highlights && locPdp.highlights.length)

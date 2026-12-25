@@ -4070,7 +4070,7 @@ function renderCatalog() {
 }
 
 function renderProductDetailPage() {
-  const titleEl = document.getElementById("pdpTitle");
+  const titleEl = document.getElementById("pdpTitle") || document.getElementById("rogPdpTitle");
   if (!titleEl) return;
   const params = new URLSearchParams(window.location.search);
   const pid = params.get("id") || "aibarza-1616";
@@ -4598,6 +4598,11 @@ function renderProductDetailPage() {
           hint: {
             zh: "6000K 白光 → 4000K 自然光 → 3000K 暖黃光實景切換 · 建議開啟音量聆聽旁白與音效",
             en: "6000K Cool → 4000K Natural → 3000K Warm scene transition · Sound & narration included",
+            ja: "6000K 昼光色 → 4000K 白色 → 3000K 電球色の実景切替 · 音声オンでご覧ください",
+            de: "6000K Kaltweiß → 4000K Neutral → 3000K Warmweiß im Szenenwechsel · Mit Ton ansehen",
+            fr: "Transition 6000K → 4000K → 3000K en situation réelle · Son et narration inclus",
+            es: "Transición real 6000K → 4000K → 3000K · Incluye narración y sonido",
+            it: "Transizione reale 6000K → 4000K → 3000K · Audio e narrazione inclusi",
           },
         },
         "led-bulb-13w": {
@@ -4616,6 +4621,11 @@ function renderProductDetailPage() {
           hint: {
             zh: "6000K 白光 → 4000K 自然光 → 3000K 暖黃光實景切換 · 建議開啟音量聆聽旁白與音效",
             en: "6000K Cool → 4000K Natural → 3000K Warm scene transition · Sound & narration included",
+            ja: "6000K 昼光色 → 4000K 白色 → 3000K 電球色の実景切替 · 音声オンでご覧ください",
+            de: "6000K Kaltweiß → 4000K Neutral → 3000K Warmweiß im Szenenwechsel · Mit Ton ansehen",
+            fr: "Transition 6000K → 4000K → 3000K en situation réelle · Son et narration inclus",
+            es: "Transición real 6000K → 4000K → 3000K · Incluye narración y sonido",
+            it: "Transizione reale 6000K → 4000K → 3000K · Audio e narrazione inclusi",
           },
         },
       };
