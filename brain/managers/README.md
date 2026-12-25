@@ -20,7 +20,7 @@
 
 | 批次 | 負責經理 | 任務內容 | 目前狀態 |
 | :---: | :--- | :--- | :---: |
-| **Batch 0** | 幕僚長 / 工程經理 | 匯入 `kissquiet.com.tw` 現有網站原始碼至本倉庫（已完成 70 個靜態頁面與 139 項 CSS/JS/圖片資產匯入，總計 15MB） | ✅ 已完成（PR #2 待合併） |
-| **Batch 1** | 工程經理 + 多語系經理 + QA | **P0 急修 + `/contact` 全 5 分頁**：清除 `Cooler Master 版`、修補 `param($m)` 亂碼、修復 `/about` 與 `/psu` 義大利文外洩、補回 `JA` 遺漏的 7 行規格、修 `/news` 6 個 `/null` 死鏈與空白圖片；徹底補齊 `/contact?tab=warranty`（含保固彈窗、除外條款、RMA 規範）及分頁 ①②③⑤ 之 7 語系 | ⏳ 待老闆核准啟動 |
-| **Batch 2** | 多語系經理 + 設計經理 + QA | **新聞中心 + 指南 + 通路 + 首頁**：補齊首頁新聞區、`/where-to-buy`、`/led-guide-2027`（16 條 FAQ）、`/psu-guide-2027`（DE/FR/ES/IT 含 21 條 FAQ）、`/2027-psu-under-2000` & `3000`、`/news` 外部評測卡片 | ⏳ 待 Batch 0 完成 |
-| **Batch 3** | 設計經理 + 工程經理 + QA | **全站統一與上線**：動態 `<title>` 多語系、修復 Edition 切換鈕與頁尾連結、處理 `/shop` / `/returns` / 45 個 `/products/*.html` 策略，通過毒舌分身全檢後部署 Cloudflare Pages | ⏳ 待 Batch 0 完成 |
+| **Batch 0** | 幕僚長 / 工程經理 | 匯入 `kissquiet.com.tw` 現有網站原始碼至本倉庫（已完成 70 個靜態頁面與 139 項 CSS/JS/圖片資產匯入，總計 15MB） | ✅ 已合併 |
+| **Batch 1** | 工程經理 + 多語系經理 + QA | **P0 急修 + `/contact` 全 5 分頁**：清除 `Cooler Master 版`、修補 `param($m)` 亂碼、修復 `/about` 與 `/psu` 義大利文外洩、補回 `JA` 遺漏的 7 行規格、修 `/news` 6 個 `/null` 死鏈；徹底補齊 `/contact?tab=warranty`（含保固彈窗、除外條款、RMA 規範）及分頁 ①②③⑤ 之 7 語系 | ✅ 已完成（PR #3 待合併） |
+| **Batch 2** | 多語系經理 + 設計經理 + QA | **新聞中心 + 指南 + 通路 + 首頁**：補齊首頁新聞區、`/where-to-buy`（含台灣通路卡片與 `#country-tw` 同步）、`/led-guide-2027`（16 條 FAQ）、`/psu-guide-2027`（DE/FR/ES/IT 含 21 條 FAQ）、`/2027-psu-under-2000` & `3000`、`/news` 外部評測卡片、修復行動版頂部 `☰` 按鈕微幅裁切 | ⏳ 待老闆核准啟動 |
+| **Batch 3** | 設計經理 + 工程經理 + QA | **全站統一與上線**：動態 `<title>` 多語系、修復 Edition 切換鈕與頁尾連結、將 45 個舊版靜態 `/products/*.html` 統一跳轉／整併至 `rog-product` 動態詳情頁（已獲老闆核准方向），通過毒舌分身全檢後部署 Cloudflare Pages | ⏳ 待 Batch 2 完成 |
