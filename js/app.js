@@ -4644,7 +4644,9 @@ function renderProductDetailPage() {
         </div>
       ` : "";
       const langBannerMap = { en: p.pdpBannersEn, ja: p.pdpBannersJa, de: p.pdpBannersDe, fr: p.pdpBannersFr, es: p.pdpBannersEs, it: p.pdpBannersIt };
-      const locBanners = langBannerMap[currentLang] || (currentLang !== "zh" ? p.pdpBannersEn : null);
+      const locBanners = langBannerMap[currentLang]
+        || (currentLang !== "zh" && window.kqGetFullPdpBanners ? window.kqGetFullPdpBanners(p.id, currentLang) : null)
+        || (currentLang !== "zh" ? p.pdpBannersEn : null);
       if (locBanners && locBanners.length) {
         bannersEl.classList.add("raw-mode");
         let locManualEmbed = "";
