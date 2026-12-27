@@ -33,14 +33,34 @@ Allow: /
 Disallow: /api/
 Disallow: /admin-stock.html
 
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
 # Perplexity AI
 User-agent: PerplexityBot
 Allow: /
 Disallow: /api/
 Disallow: /admin-stock.html
 
-# Google AI Overviews & Gemini
+# Google AI Overviews, Gemini & Vertex AI
 User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: GoogleOther
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Google-InspectionTool
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Google-CloudVertexBot
 Allow: /
 Disallow: /api/
 Disallow: /admin-stock.html
@@ -56,4 +76,299 @@ Allow: /
 Disallow: /api/
 Disallow: /admin-stock.html
 
+# Google Search & Gemini
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# Microsoft Copilot & Bing AI
+User-agent: bingbot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: BingPreview
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# Anthropic Claude Search & AI
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# Perplexity User
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# xAI Grok
+User-agent: GrokBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: xAI-Bot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# Meta AI
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# DuckDuckGo AI, DeepSeek, Mistral, You.com & Cohere
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: DeepSeekBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: YouBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# Russia / CIS Search Engines
+User-agent: Yandex
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: YandexBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Mail.RU_Bot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# South Korea (Naver / Kakao)
+User-agent: Yeti
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Daumoa
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# Vietnam (C廙 C廙)
+User-agent: Coccocbot-Web
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Coccocbot-Image
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# Europe Regional Search (Qwant / Seznam)
+User-agent: Qwantify
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: SeznamBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# APAC / China Search Engines
+User-agent: Baiduspider
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Sogou web spider
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Bytespider
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: PetalBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: 360Spider
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: YisouSpider
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# Alibaba Qwen / Tongyi Qianwen AI
+User-agent: QwenBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: TongyiSpider
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# Apple Search, Kagi & Phind
+User-agent: Applebot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: KagiBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: PhindBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+
+# Additional Social & AI Crawlers
+User-agent: FacebookBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Grok
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Bravebot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: CCBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Qwantbot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# Mistral, Cohere, You.com, Exa, Tavily, AI2 & Emerging AI Search
+User-agent: MistralAI-User
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Cohere-ai
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: YouBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: ExaBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: TavilyBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Ai2Bot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: PanguBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Diffbot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+# Global Regional & Alternative Search Engines (DuckDuckGo, Yahoo, Mojeek, Mail.RU, Naver, Daum, Zum)
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Yahoo! Slurp
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: MojeekBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Mail.RU_Bot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: NaverBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: Daumoa
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+User-agent: ZumBot
+Allow: /
+Disallow: /api/
+Disallow: /admin-stock.html
+
+LLMs-Txt: https://www.kissquiet.com.tw/llms.txt
+LLMs-Full-Txt: https://www.kissquiet.com.tw/llms-full.txt
 Sitemap: https://www.kissquiet.com.tw/sitemap.xml
